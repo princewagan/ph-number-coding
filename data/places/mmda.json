@@ -1,0 +1,102 @@
+{
+  "id": "mmda",
+  "name": "MMDA main roads",
+  "status": "own",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Metro Manila Traffic Code of 2023, Section 12",
+  "text": {
+    "en": "EDSA, C5, Roxas Boulevard, Commonwealth and the other main and national roads of Metro Manila. SLEX, Skyway, NAIAX and other expressways have no coding, but it applies again once you exit.",
+    "fil": "EDSA, C5, Roxas Boulevard, Commonwealth at iba pang pangunahing kalsada at national road sa Metro Manila. Walang coding sa SLEX, Skyway, NAIAX at iba pang expressway, pero may coding ulit paglabas mo."
+  },
+  "rules": [
+    {
+      "from": "2022-08-15",
+      "to": null,
+      "days": {
+        "mon": [
+          1,
+          2
+        ],
+        "tue": [
+          3,
+          4
+        ],
+        "wed": [
+          5,
+          6
+        ],
+        "thu": [
+          7,
+          8
+        ],
+        "fri": [
+          9,
+          0
+        ]
+      },
+      "hours": [
+        [
+          "07:00",
+          "10:00"
+        ],
+        [
+          "17:00",
+          "20:00"
+        ]
+      ],
+      "holidays": "suspended",
+      "fine": 500
+    }
+  ],
+  "ncap": {
+    "status": "active",
+    "since": "2025-05-26",
+    "en": "MMDA cameras also catch coding violations.",
+    "fil": "Nahuhuli rin ng camera ng MMDA ang coding violation.",
+    "source": {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2025-09-11",
+      "url": "https://x.com/MMDA/status/1965890799868182805",
+      "quote": "Kasama po sa hinuhuli ng NCAP ang number coding violation."
+    }
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "Metro Manila Traffic Code of 2023, UP Law Center copy (PDF, 119 MB)",
+      "date": "2023-02-01",
+      "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+      "quote": "the operation on any road or highway shall be prohibited from 7:00 AM to 10:00 AM and 5:00 PM to 8:00 PM"
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2026-04-13",
+      "url": "https://x.com/MMDA/status/2043476891047452997",
+      "quote": "Implemented po ang Number Coding Scheme mula 7:00 a.m. to 10:00 a.m. and 5:00 p.m. to 8:00 p.m. on weekdays except holidays."
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2026-02-10",
+      "url": "https://x.com/MMDA/status/2021033295690203334",
+      "quote": "All national roads ay may number coding, kasama rito ang airport-vicinity roads tulad ng MIA Road na ngayon ay NAIA Road (sa ibaba). Ang NAIA expressway, Skyway, SLEX, at iba pang expressways naman ay walang number coding."
+    },
+    {
+      "type": "official",
+      "publisher": "PTV News, on MMDA Resolution No. 22-14",
+      "date": "2022-08-11",
+      "url": "https://ptvnews.ph/mmda-to-implement-expanded-number-coding-scheme-on-aug-15/",
+      "quote": "Meanwhile, existing number coding ordinances of the respective local government units will prevail on secondary roads."
+    },
+    {
+      "type": "news",
+      "publisher": "DZRH",
+      "date": "2026-11-03",
+      "url": "https://www.dzrh.com.ph/post/mmda-resumes-number-coding-scheme-in-metro-manila",
+      "quote": "Motorists may travel during the designated window hours from 10:01 a.m. to 4:59 p.m. and from 8:01 p.m. to 6:59 a.m. the following day."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "about": "Who is exempt on MMDA roads and in cities that use the Metro Manila Traffic Code. Makati, Mandaluyong and Baguio have their own lists.",
+  "exempt": [
+    {
+      "en": "Public transport, including tricycles and app-based cars (TNVS)",
+      "fil": "Pampublikong sasakyan, kasama ang tricycle at TNVS",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+          "date": "2023-02-01",
+          "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+          "quote": "a) Public Utility Vehicles (Including Tricycles); b) Transportation Network Vehicles or TNVs"
+        }
+      ]
+    },
+    {
+      "en": "Motorcycles",
+      "fil": "Motorsiklo",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+          "date": "2023-02-01",
+          "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+          "quote": "c) Motorcycles"
+        }
+      ]
+    },
+    {
+      "en": "Ambulances, fire trucks, garbage trucks and fuel trucks",
+      "fil": "Ambulansiya, trak ng bumbero, trak ng basura at trak ng gasolina",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+          "date": "2023-02-01",
+          "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+          "quote": "d) Garbage Trucks; e) Fuel Trucks; f) Ambulances; g) Fire Trucks"
+        }
+      ]
+    },
+    {
+      "en": "Marked government and media vehicles",
+      "fil": "Sasakyan ng gobyerno at media na may marka",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+          "date": "2023-02-01",
+          "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+          "quote": "Registered and marked Government Vehicles; i) Marked Media Vehicles"
+        }
+      ]
+    },
+    {
+      "en": "Vehicles carrying essential or perishable goods",
+      "fil": "Sasakyang may dalang pangunahing bilihin o mga produktong madaling mabulok",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+          "date": "2023-02-01",
+          "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+          "quote": "motor vehicles carrying essential or perishable goods"
+        }
+      ]
+    },
+    {
+      "en": "Electric cars, plug-in hybrids and full hybrids, in every city, until 2030",
+      "fil": "Electric car, plug-in hybrid at full hybrid, sa lahat ng lungsod, hanggang 2030",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Republic Act No. 11697, Section 25, Lawphil copy",
+          "date": "2022-04-15",
+          "url": "https://lawphil.net/statutes/repacts/ra2022/ra_11697_2022.html",
+          "quote": "Exemption from the mandatory unified vehicular volume reduction program, number-coding scheme, or other similar schemes implemented by the Metropolitan Manila Development Authority, other similar agencies, and LGUs"
+        }
+      ]
+    }
+  ],
+  "notExempt": [
+    {
+      "en": "Mild hybrids, which can't run on electricity alone, even if the car is sold as a hybrid. The Department of Energy left them out.",
+      "fil": "Mild hybrid, na hindi kayang tumakbo sa kuryente lang, kahit hybrid ang tawag sa kotse. Hindi ito isinama ng Department of Energy.",
+      "sources": [
+        {
+          "type": "news",
+          "publisher": "DZRH",
+          "date": "2025-09-03",
+          "url": "https://www.dzrh.com.ph/post/lcsp-hits-doe-over-mild-hybrid-car-exclusion-from-coding-exemption-rules",
+          "quote": "Mild hybrids, which cannot run on electric power alone and only assist the internal combustion engine, were excluded."
+        },
+        {
+          "type": "news",
+          "publisher": "Manila Bulletin",
+          "date": "2023-09-04",
+          "url": "https://mb.com.ph/2023/9/4/hybrid-vs-mild-hybrid-which-one-is-actually-exempted-from-coding",
+          "quote": "The list does not include any mild hybrid electric vehicles (MHEVs)."
+        }
+      ]
+    },
+    {
+      "en": "Senior citizens and people with disabilities. The MMDA ended this exemption in 2022. Some cities still have it on their own roads.",
+      "fil": "Senior citizen at PWD. Inalis ito ng MMDA noong 2022. Mayroon pa nito ang ilang lungsod sa sarili nilang mga kalsada.",
+      "sources": [
+        {
+          "type": "news",
+          "publisher": "The Manila Times",
+          "date": "2022-09-01",
+          "url": "https://www.manilatimes.net/2022/09/01/news/mmda-lifts-exemptions-on-senior-citizens-pwds-in-number-coding-traffic-scheme/1856840",
+          "quote": "senior citizens and persons with disabilities are no longer exempted"
+        }
+      ]
+    },
+    {
+      "en": "Doctors: ask the MMDA first, at 136. In 2024 it said a valid PRC license was enough, and in 2025 doctors were still on its list. But its list of November 2026 doesn't name them, and neither does the Traffic Code.",
+      "fil": "Doktor: magtanong muna sa MMDA, sa 136. Sinabi nito noong 2024 na sapat na ang valid na lisensya mula sa PRC, at nasa listahan pa nito ang mga doktor noong 2025. Pero wala sila sa listahan nito noong Nobyembre 2026, pati sa Traffic Code.",
+      "sources": [
+        {
+          "type": "official",
+          "publisher": "MMDA on X",
+          "date": "2024-04-03",
+          "url": "https://x.com/MMDA/status/1775467946300846574",
+          "quote": "Medical Doctors and Physicians with valid and updated PRC License. ay exempted po sa MMDA number coding"
+        },
+        {
+          "type": "official",
+          "publisher": "MMDA on X",
+          "date": "2025-02-19",
+          "url": "https://x.com/MMDA/status/1892018439927001171",
+          "quote": "Ito lang po ang exempted sa coding: Medical Doctors, PUV, tricycles, TNVS, Motorcycles"
+        },
+        {
+          "type": "news",
+          "publisher": "DZRH, with the MMDA list",
+          "date": "2026-11-03",
+          "url": "https://www.dzrh.com.ph/post/mmda-resumes-number-coding-scheme-in-metro-manila",
+          "quote": "The MMDA said the scheme exempts public utility vehicles, transport network vehicle services, motorcycles, garbage trucks, marked government vehicles, petroleum trucks, marked media vehicles, fire trucks, ambulances, and vehicles carrying perishable or essential goods."
+        }
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "place": "baguio",
+      "en": "Baguio: cars carrying a senior citizen who lives there or in one of five nearby towns, to or from a clinic, a hospital or work, from 9 AM to 3 PM",
+      "fil": "Baguio: kotseng may sakay na senior citizen na nakatira roon o sa isa sa limang karatig-bayan, papunta o galing sa klinika, ospital o trabaho, mula 9 AM hanggang 3 PM",
+      "sources": [
+        {
+          "type": "news",
+          "publisher": "Zigzag Weekly, on Ordinance 94",
+          "date": "2026-03-01",
+          "url": "https://www.zigzagweekly.net/blistt-seniors-exemption-from-coding-at-9-am-to-3-pm-for-medical-work-purposes-in-effect/",
+          "quote": "private motor vehicles transporting senior citizen/s who are resident/s of BLISTT"
+        }
+      ]
+    },
+    {
+      "place": "makati",
+      "en": "Makati: doctors on the way to an emergency. Also seniors with its Blu Card, the city said in 2022, but its list of October 2026 doesn't mention them.",
+      "fil": "Makati: doktor na papunta sa emergency. Pati senior na may Blu Card nito, ayon sa lungsod noong 2022, pero wala sila sa listahan nito noong Oktubre 2026.",
+      "sources": [
+        {
+          "type": "news",
+          "publisher": "Manila Bulletin",
+          "date": "2026-10-29",
+          "url": "https://mb.com.ph/2026/10/29/makati-warns-vs-coding-scheme-misinformation",
+          "quote": "vehicles used by doctors or medical practitioners responding to emergencies"
+        },
+        {
+          "type": "official",
+          "publisher": "Makati Traffic on X",
+          "date": "2022-05-31",
+          "url": "https://x.com/MakatiTraffic/status/1531572963040198657",
+          "quote": "Only Senior Citizen Blu card holder are exempted in number coding in Makati City."
+        }
+      ]
+    },
+    {
+      "place": "mandaluyong",
+      "en": "Mandaluyong: cars carrying a senior citizen or a person with a disability, but we couldn't confirm that this ordinance still applies",
+      "fil": "Mandaluyong: kotseng may sakay na senior citizen o PWD, pero hindi namin nakumpirma kung umiiral pa ang ordinansang ito",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Mandaluyong, Ordinance 892, Section 168",
+          "date": "2022",
+          "url": "https://mandaluyongcitycouncil.com/storage/legislative/attachments/OrdinanceNo_892_S-2022_English.pdf",
+          "quote": "Vehicles either driven by a Senior Citizen or PWDs or is a passenger"
+        }
+      ]
+    },
+    {
+      "place": "paranaque",
+      "en": "Parañaque: senior citizens who live there. A 2016 ordinance also covers people with disabilities who live there, but we couldn't confirm that this part still applies.",
+      "fil": "Parañaque: senior citizen na nakatira roon. Kasama rin sa ordinansa noong 2016 ang PWD na nakatira roon, pero hindi namin nakumpirma kung umiiral pa ang bahaging ito.",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Parañaque City, Ordinance 16-09",
+          "date": "2016",
+          "url": "https://paranaquecity.gov.ph/approved-ordinance/",
+          "quote": "ON ALL ROADS IN THIS CITY TO THE RESIDENT SENIOR CITIZENS AND PERSONS WITH DISABILITY (PWD)",
+          "via": "search engine"
+        },
+        {
+          "type": "news",
+          "publisher": "Manila Bulletin, on Parañaque seniors",
+          "date": "2026-07-19",
+          "url": "https://mb.com.ph/2026/07/19/indigent-seniors-in-paranaque-get-p3k-social-pension",
+          "quote": "exemption from the number coding scheme"
+        }
+      ]
+    },
+    {
+      "place": "pasig",
+      "en": "Pasig: cars carrying a person with a disability who is registered there and shows the ID",
+      "fil": "Pasig: kotseng may sakay na PWD na nakarehistro roon at may ipapakitang ID",
+      "sources": [
+        {
+          "type": "law",
+          "publisher": "Pasig, Ordinance 74, Section 51 (PDF, 21 MB)",
+          "date": "2024",
+          "url": "https://assets.pasigcity.gov.ph/storage/city_ordinance/2024/12/02/67b313486e70b1739789128Ord%2074-2024.pdf",
+          "quote": "Private vehicles carrying Persons with Disabilities, whether as driver or passenger, shall at all times be exempt from the vehicle number coding scheme within the territorial jurisdiction of Pasig City."
+        }
+      ]
+    }
+  ],
+  "sticker": {
+    "en": "No plate yet? Use the last digit on the conduction sticker.",
+    "fil": "Wala pang plaka? Gamitin ang huling numero sa conduction sticker.",
+    "sources": [
+      {
+        "type": "news",
+        "publisher": "Top Gear Philippines, quoting the MMDA",
+        "date": "2024-05-07",
+        "url": "https://www.topgear.com.ph/news/motoring-news/conduction-plate-coding-2024-a5100-20240507",
+        "quote": "It’s the last digit before the letter."
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "san-juan",
+  "name": "San Juan",
+  "status": "mmda",
+  "confidence": "medium",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 10, Series of 2003, and City Ordinance No. 9, Series of 2023",
+  "text": {
+    "en": "Same hours as the MMDA, because the city adopted the Metro Manila Traffic Code in 2023. Its older ordinance, from 2003, said 7 AM to 7 PM. In October 2026 it posted a table of fines that starts with number coding, P500.",
+    "fil": "Kapareho ng oras ng MMDA, dahil in-adopt ng lungsod ang Metro Manila Traffic Code noong 2023. 7 AM hanggang 7 PM ang nasa luma nitong ordinansa noong 2003. Noong Oktubre 2026, nag-post ito ng listahan ng multa na nagsisimula sa number coding, P500."
+  },
+  "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras started on October 5, 2026 on all major roads of the city.",
+    "fil": "Nagsimula ang mga camera ng lungsod noong Oktubre 5, 2026 sa lahat ng pangunahing kalsada nito.",
+    "source": {
+      "type": "news",
+      "publisher": "GMA News",
+      "date": "2026-10-05",
+      "url": "https://www.gmanetwork.com/news/topstories/metro/1004746/ncap-implementation-starts-in-parts-of-metro-manila-today-october-5-2026/story/",
+      "quote": "All major roads in San Juan City are covered by NCAP"
+    }
+  },
+  "sources": [
+    {
+      "type": "official",
+      "publisher": "City of San Juan, table of fines",
+      "date": "2026-10-08",
+      "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Selected_Announcement/2468/metro-manila-traffic-code-of-2023",
+      "quote": "Ito ang sinusunod ng MMDA at lahat ng LGUs na nagpapatupad ng NCAP."
+    },
+    {
+      "type": "law",
+      "publisher": "City of San Juan, first page",
+      "date": "2023",
+      "url": "https://www.sanjuancity.gov.ph/SP_public/LegitasWebStorage/CityOrdinances/C.O.%20009-2023/CO%209%20-%202023.pdf",
+      "quote": "AN ORDINANCE ADOPTING THE JOINT METRO MANILA TRAFFIC CIRCULAR NO. 1, SERIES OF 2023"
+    },
+    {
+      "type": "law",
+      "publisher": "Municipality of San Juan, first page",
+      "date": "2003",
+      "url": "https://www.sanjuancity.gov.ph/SP_public/LegitasWebStorage/CityOrdinances/M.O.%20010-2003/CO%2010%20-%202003.pdf",
+      "quote": "shall be prohibited to operate in the Municipality of San Juan during the corresponding days of the week herein indicated, from 7:00 a.m. to 7:00 p.m."
+    }
+  ]
+}

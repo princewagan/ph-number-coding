@@ -1,0 +1,41 @@
+{
+  "id": "marikina",
+  "name": "Marikina",
+  "status": "none",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 011, Series of 2026",
+  "text": {
+    "en": "No number coding on city roads. The city left it out of its traffic ordinance. Marcos Highway still has MMDA coding, from Katipunan to Town and Country. The MMDA also said in February 2026 that all national roads have coding, so be careful on other national roads in the city.",
+    "fil": "Walang number coding sa mga kalsada ng lungsod. Hindi ito isinama sa ordinansa. May coding pa rin ang MMDA sa Marcos Highway, mula Katipunan hanggang Town and Country. Sabi rin ng MMDA noong Pebrero 2026, may coding sa lahat ng national road, kaya mag-ingat sa iba pang national road sa lungsod."
+  },
+  "mainRoads": [
+    "Marcos Highway"
+  ],
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "City of Marikina",
+      "date": "2026-03-23",
+      "url": "https://fdpp.marikina.gov.ph/file/ordinance/ORDINANCE%20NO.%20011,%20SERIES%20OF%202026.pdf",
+      "quote": "This Ordinance shall not adopt the pertinent provisions relating to the Number Coding System, and the Light Truck Ban."
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2025-05-16",
+      "url": "https://x.com/MMDA/status/1923135444964765913",
+      "quote": "Wala pong coding sa Marikina. Except sa Marcos Highway may coding po simula Katipunan to Town and Country."
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2026-02-10",
+      "url": "https://x.com/MMDA/status/2021033295690203334",
+      "quote": "All national roads ay may number coding"
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "about": "One-off suspensions, on top of holidays. Times are Manila time and both ends count. The list starts in 2026 and may miss some. Most local holidays are not in it.",
+  "checked": "2026-12-24",
+  "suspensions": [
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-01-02T00:00",
+      "to": "2026-01-02T23:59",
+      "name": "New Year break",
+      "source": {
+        "publisher": "The Philippine Star",
+        "url": "https://www.philstar.com/nation/2025/12/23/2496145/number-coding-lifted-8-days",
+        "quote": "The number coding scheme will be suspended from Dec. 23 to 25 and from Dec. 29 to Jan. 2, 2026."
+      }
+    },
+    {
+      "places": [
+        "makati"
+      ],
+      "from": "2026-04-01T00:00",
+      "to": "2026-04-01T23:59",
+      "name": "Holy Wednesday",
+      "source": {
+        "publisher": "Makati Traffic on X",
+        "url": "https://x.com/MakatiTraffic/status/2038994797244117417",
+        "quote": "The Number Coding Scheme in Makati is suspended on April 1, 2026 (Holy Wednesday)"
+      }
+    },
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-04-01T12:00",
+      "to": "2026-04-01T23:59",
+      "name": "Holy Wednesday",
+      "source": {
+        "publisher": "GMA News",
+        "url": "https://www.gmanetwork.com/news/topstories/metro/981552/mmda-suspends-number-coding-scheme-from-april-1-to-april-3/story",
+        "quote": "will be suspended from 12 noon of Holy Wednesday, April 1 until Good Friday, April 3"
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-04-08T00:00",
+      "to": "2026-04-24T23:59",
+      "name": "Fuel crisis",
+      "source": {
+        "publisher": "Daily Tribune",
+        "url": "https://tribune.net.ph/2026/04/07/baguio-suspends-number-coding-amid-fuel-driven-transport-shortage",
+        "quote": "the temporary suspension of the city’s number coding scheme from 8 April to 24 April 2026"
+      }
+    },
+    {
+      "places": [
+        "manila"
+      ],
+      "from": "2026-06-24T00:00",
+      "to": "2026-06-24T23:59",
+      "name": "Manila Day",
+      "note": "The Manila Bulletin reported an MMDA suspension on this day without saying where it applied.",
+      "source": {
+        "publisher": "DZRH",
+        "url": "https://www.dzrh.com.ph/post/manila-govt-suspends-number-coding-scheme-for-manila-day-2026",
+        "quote": "The expanded number coding scheme in Manila is suspended on Wednesday, June 24"
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-07-09T14:33",
+      "to": "2026-07-09T23:59",
+      "name": "Earthquake",
+      "note": "The notice gives no hour. The earthquake was at 2:33 PM, so coding was lifted some time after that.",
+      "source": {
+        "publisher": "City of Baguio",
+        "url": "https://main.baguio.gov.ph/media/announcements/BM1Z3RG6/coding-lifted",
+        "quote": "Mayor Benjamin Magalong lifts the Number Coding Scheme today, July 9, 2026",
+        "via": "browser"
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-07-10T12:00",
+      "to": "2026-07-10T23:59",
+      "name": "Typhoon Inday",
+      "note": "The notice gives no hour for coding. Classes were suspended from noon, so this starts at noon.",
+      "source": {
+        "publisher": "City of Baguio",
+        "url": "https://main.baguio.gov.ph/media/announcements/5E89nZMx/class-suspension",
+        "quote": "Number Coding is likewise lifted.",
+        "via": "browser"
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-08-04T00:00",
+      "to": "2026-08-04T23:59",
+      "name": "Tropical Depression Luis",
+      "source": {
+        "publisher": "Manila Bulletin",
+        "url": "https://mb.com.ph/2026/08/03/classes-number-coding-cancelled-in-baguio-on-aug-4-due-to-luis",
+        "quote": "cancelling classes, including the number coding scheme"
+      }
+    },
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-08-05T17:00",
+      "to": "2026-08-05T20:00",
+      "name": "Tropical Storm Maymay",
+      "source": {
+        "publisher": "The Manila Times",
+        "url": "https://www.manilatimes.net/2026/08/05/news/mmda-suspends-number-coding-due-to-bad-weather/2398750",
+        "quote": "announced the suspension of the number coding scheme on Wednesday afternoon from 5 p.m. to 8 p.m. due to inclement weather"
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-08-06T00:00",
+      "to": "2026-08-06T23:59",
+      "name": "Tropical Storm Maymay",
+      "source": {
+        "publisher": "Manila Bulletin",
+        "url": "https://mb.com.ph/2026/08/05/classes-suspended-in-baguio-benguet-due-to-maymay",
+        "quote": "The number coding ordinance was also suspended"
+      }
+    },
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-08-06T00:00",
+      "to": "2026-08-06T23:59",
+      "name": "Tropical Storm Maymay",
+      "source": {
+        "publisher": "GMA News",
+        "url": "https://www.gmanetwork.com/news/topstories/metro/997538/number-coding-suspended-thursday-maymay/story/",
+        "quote": "Suspended ang pagpapatupad ng Expanded Number Coding Scheme ngayong araw, Agosto 6, Huwebes"
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-08-07T13:00",
+      "to": "2026-08-07T23:59",
+      "name": "Habagat rains",
+      "source": {
+        "publisher": "Daily Tribune",
+        "url": "https://tribune.net.ph/2026/08/07/baguio-suspends-college-classes-government-work-friday-afternoon",
+        "quote": "The city's regular number coding scheme has also been lifted for the remainder of the day."
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-08-10T00:00",
+      "to": "2026-08-10T23:59",
+      "name": "Habagat rains",
+      "source": {
+        "publisher": "Daily Tribune",
+        "url": "https://tribune.net.ph/2026/08/09/baguio-suspends-face-to-face-classes-on-10-august",
+        "quote": "The Number Coding Scheme is likewise suspended on the same date."
+      }
+    },
+    {
+      "places": [
+        "makati"
+      ],
+      "from": "2026-08-10T00:00",
+      "to": "2026-08-10T23:59",
+      "name": "Habagat rains",
+      "source": {
+        "publisher": "Makati Traffic on X",
+        "url": "https://x.com/MakatiTraffic/status/2086573630423744687",
+        "quote": "the number coding scheme in Makati is suspended today, August 10, 2026"
+      }
+    },
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-08-10T00:00",
+      "to": "2026-08-10T23:59",
+      "name": "Habagat rains",
+      "source": {
+        "publisher": "DZRH",
+        "url": "https://www.dzrh.com.ph/post/mmda-suspends-number-coding-on-aug-10-due-to-heavy-rains",
+        "quote": "suspended the implementation of the expanded number coding scheme on Monday, August 10"
+      }
+    },
+    {
+      "places": [
+        "makati"
+      ],
+      "from": "2026-08-12T17:50",
+      "to": "2026-08-12T23:59",
+      "name": "Habagat rains",
+      "note": "The notice gives no hour. It was posted at 5:50 PM.",
+      "source": {
+        "publisher": "My Makati on Facebook",
+        "url": "https://www.facebook.com/MyMakatiVerified/posts/1504330595063386/",
+        "quote": "the number coding scheme in Makati is suspended today, August 12, 2026",
+        "via": "browser"
+      }
+    },
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-08-13T17:00",
+      "to": "2026-08-13T20:00",
+      "name": "Habagat rains",
+      "source": {
+        "publisher": "GMA News",
+        "url": "https://www.gmanetwork.com/news/topstories/metro/998433/mmda-number-coding-scheme-suspended-afternoon-of-aug-13-2026-amid-habagat/story/",
+        "quote": "is suspended on Thursday afternoon, August 13"
+      }
+    },
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-08-14T10:30",
+      "to": "2026-08-14T23:59",
+      "name": "Habagat rains",
+      "source": {
+        "publisher": "DZRH",
+        "url": "https://www.dzrh.com.ph/post/mmda-suspends-number-coding-scheme-amid-heavy-rains",
+        "quote": "suspended the implementation of the Expanded Number Coding Scheme starting at 10:30 a.m. Friday"
+      }
+    },
+    {
+      "places": [
+        "makati"
+      ],
+      "from": "2026-08-14T12:05",
+      "to": "2026-08-14T23:59",
+      "name": "Habagat rains",
+      "note": "The notice gives no hour. It was posted at 12:05 PM.",
+      "source": {
+        "publisher": "Makati Traffic on X",
+        "url": "https://x.com/MakatiTraffic/status/2088114748391047418",
+        "quote": "the number coding scheme in Makati is suspended today, August 14, 2026"
+      }
+    },
+    {
+      "places": [
+        "quezon"
+      ],
+      "from": "2026-08-19T00:00",
+      "to": "2026-08-19T23:59",
+      "name": "Quezon City Day",
+      "source": {
+        "publisher": "The Manila Times",
+        "url": "https://www.manilatimes.net/2026/08/19/news/number-coding-in-effect-except-quezon-city-mmda/2408102",
+        "quote": "Number coding remains in effect across Metro Manila on Wednesday except in Quezon City"
+      }
+    },
+    {
+      "places": [
+        "baguio"
+      ],
+      "from": "2026-09-03T12:00",
+      "to": "2026-09-03T23:59",
+      "name": "Habagat rains",
+      "note": "Lifted together with government work, from noon.",
+      "source": {
+        "publisher": "GMA News",
+        "url": "https://www.gmanetwork.com/news/topstories/regions/1000979/baguio-suspends-gov-t-work-lifts-number-coding-on-sep-3-3026-amid-habagat/story/",
+        "quote": "The Baguio City number coding scheme was also suspended for Thursday."
+      }
+    },
+    {
+      "places": [
+        "makati"
+      ],
+      "from": "2026-11-16T00:00",
+      "to": "2026-11-18T23:59",
+      "name": "ASEAN Summit",
+      "source": {
+        "publisher": "City of Makati. The dates are in the picture",
+        "url": "https://www.makati.gov.ph/content/events/143559",
+        "quote": "Traffic Advisory: Number Coding Scheme (49th ASEAN Summit)",
+        "via": "browser"
+      }
+    },
+    {
+      "places": [
+        "mmda"
+      ],
+      "from": "2026-11-16T00:00",
+      "to": "2026-11-18T23:59",
+      "name": "ASEAN Summit",
+      "source": {
+        "publisher": "Philippine News Agency",
+        "url": "https://www.pna.gov.ph/article/mmda-2-edsa-lanes-closed-for-asean-delegates-dry-runs-set",
+        "quote": "Number coding will be suspended from Nov. 16 to 18"
+      }
+    }
+  ]
+}

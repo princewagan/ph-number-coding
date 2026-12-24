@@ -1,0 +1,77 @@
+{
+  "id": "makati",
+  "name": "Makati",
+  "status": "own",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "City Ordinance No. 2003-089",
+  "text": {
+    "en": "Makati has its own rule: 7 AM to 7 PM with no window hours. The city lifts it on holidays and announces other suspensions itself. On EDSA the MMDA hours apply. On other big roads inside the city, such as Osmeña Highway, follow the city's hours to be safe. The 10 EMBO barangays now belong to Taguig, so this rule no longer covers them.",
+    "fil": "May sariling patakaran ang Makati: 7 AM hanggang 7 PM, walang window hours. Walang coding kapag holiday, at ang lungsod mismo ang nag-aanunsyo ng ibang suspensyon. Sa EDSA, oras ng MMDA ang sinusunod. Sa ibang malaking kalsada sa loob ng lungsod, gaya ng Osmeña Highway, sundin ang oras ng lungsod para sigurado. Nasa Taguig na ang 10 EMBO barangay, kaya hindi na sila sakop nito."
+  },
+  "mainRoads": [
+    "EDSA"
+  ],
+  "rules": [
+    {
+      "from": "2022-03-16",
+      "to": null,
+      "days": {
+        "mon": [
+          1,
+          2
+        ],
+        "tue": [
+          3,
+          4
+        ],
+        "wed": [
+          5,
+          6
+        ],
+        "thu": [
+          7,
+          8
+        ],
+        "fri": [
+          9,
+          0
+        ]
+      },
+      "hours": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "holidays": "suspended",
+      "fine": 500
+    }
+  ],
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2026-04-15",
+      "url": "https://x.com/MMDA/status/2044237013839380870",
+      "quote": "*MAKATI CITY - 7AM to 7PM / NO WINDOW HOURS."
+    },
+    {
+      "type": "official",
+      "publisher": "Makati Traffic on X",
+      "date": "2026-04-08",
+      "url": "https://x.com/MakatiTraffic/status/2041791980037173648",
+      "quote": "The number coding scheme is automatically suspended during holidays."
+    },
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2026-10-29",
+      "url": "https://mb.com.ph/2026/10/29/makati-warns-vs-coding-scheme-misinformation",
+      "quote": "Under the ordinance, the number coding scheme runs from 7 a.m. to 7 p.m. on weekdays, with no window hours."
+    }
+  ]
+}

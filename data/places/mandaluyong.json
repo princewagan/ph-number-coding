@@ -1,0 +1,31 @@
+{
+  "id": "mandaluyong",
+  "name": "Mandaluyong",
+  "status": "mmda",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 892, Series of 2022, and No. 917, Series of 2023",
+  "text": {
+    "en": "Same hours as the MMDA, on all national and city roads.",
+    "fil": "Kapareho ng oras ng MMDA, sa lahat ng national at city road."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "Mandaluyong City Council",
+      "date": "2022-09-02",
+      "url": "https://mandaluyongcitycouncil.com/storage/legislative/attachments/OrdinanceNo_892_S-2022_English.pdf",
+      "quote": "in all national or city roads within the jurisdiction of the City of Mandaluyong"
+    },
+    {
+      "type": "law",
+      "publisher": "Mandaluyong City Council",
+      "date": "2023-02-27",
+      "url": "https://mandaluyongcitycouncil.com/storage/legislative/attachments/OrdinanceNo_917_S-2023_English.pdf",
+      "quote": "This Ordinance shall be implemented on all major roads, secondary or other roads and thoroughfares in the territorial jurisdiction of the City of Mandaluyong"
+    }
+  ]
+}

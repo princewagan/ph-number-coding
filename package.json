@@ -1,0 +1,19 @@
+{
+  "name": "ph-number-coding",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Number coding rules in the Philippines as open data, with sources and dates",
+  "type": "module",
+  "license": "MIT AND CC-BY-4.0",
+  "exports": {
+    ".": "./src/coding.js",
+    "./rules.json": "./rules.json"
+  },
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node tools/build.js --check && node --check web/app.js && node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

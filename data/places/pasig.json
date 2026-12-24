@@ -1,0 +1,31 @@
+{
+  "id": "pasig",
+  "name": "Pasig",
+  "status": "mmda",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 15, Series of 2023",
+  "text": {
+    "en": "Same hours as the MMDA, on national and city roads.",
+    "fil": "Kapareho ng oras ng MMDA, sa national at city road."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "Pasig City",
+      "date": "2023-03-13",
+      "url": "https://assets.pasigcity.gov.ph/storage/city_ordinance/2023/03/13/64dddd23f2d5b1692261667Ord.%20No.%2015-2023.pdf",
+      "quote": "The City Government of Pasig hereby adopts the Metro Manila Traffic Code of 2023."
+    },
+    {
+      "type": "official",
+      "publisher": "Pasig City",
+      "date": "2026-08-20",
+      "url": "https://pasigcity.gov.ph/news-and-releases/mmda-advisory-suspension-of-expanded-number-coding-scheme-on-august-21-2026-663",
+      "quote": "Suspendido ang pagpapatupad ng expanded number coding scheme bukas, August 21, 2026"
+    }
+  ]
+}

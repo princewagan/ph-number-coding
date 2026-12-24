@@ -1,0 +1,38 @@
+{
+  "id": "las-pinas",
+  "name": "Las Piñas",
+  "status": "mmda",
+  "confidence": "medium",
+  "checked": "2026-12-24",
+  "law": null,
+  "text": {
+    "en": "Same hours as the MMDA. The city suspended coding for Holy Week in April 2025, so it was in force then. A Friendship Route sticker doesn't exempt you.",
+    "fil": "Kapareho ng oras ng MMDA. Sinuspinde ito ng lungsod noong Semana Santa ng Abril 2025, kaya umiiral ito noon. Hindi exempted ang may Friendship Route sticker."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "official",
+      "publisher": "Las Piñas City Update on X",
+      "date": "2023-09-12",
+      "url": "https://x.com/pinas_city/status/1701465146852544660",
+      "quote": "Number coding hours in Las Piñas from 7AM to 10AM and 5PM to 8PM. Frienship stickers are not exempted from coding hours."
+    },
+    {
+      "type": "news",
+      "publisher": "Metro News Central",
+      "date": "2025-04",
+      "url": "https://metronewscentral.net/las-pinas/metro-cities/las-pinas-suspends-number-coding-scheme",
+      "quote": "City Government has announced the suspension of the Expanded Number Coding Scheme for two days in observance of Holy Week."
+    },
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2022-09-09",
+      "url": "https://mb.com.ph/2022/09/09/las-pinas-friendship-route-stickers-do-not-exempt-motorists-from-number-coding-scheme-mayor-aguilar",
+      "quote": "the city prohibits vehicles with license plates ending in numbers in 1 and 2 on Mondays, 3 and 4 on Tuesdays, 5 and 6 on Wednesdays, 7 and 8 on Thursdays, and 9 and 0 on Fridays from 7-10 a.m. and 5-8 p.m."
+    }
+  ]
+}

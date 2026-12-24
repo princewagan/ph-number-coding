@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coding ba ako? Number coding today</title>
+<meta name="description" content="Tap the last digit of your plate to see if number coding bans you right now, and on which roads in Metro Manila and Baguio. Every rule has a source.">
+<meta property="og:title" content="Coding ba ako?">
+<meta property="og:description" content="Tap the last digit of your plate to see if number coding bans you right now, and where. Metro Manila and Baguio. Not an MMDA site.">
+<meta property="og:url" content="https://princewagan.github.io/ph-number-coding/">
+<meta property="og:image" content="https://princewagan.github.io/ph-number-coding/preview.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23c4122f'/%3E%3Cpath d='M6 16h20' stroke='%23fff' stroke-width='6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="ask">
+    <div class="title">
+      <h1>Coding ba ako?</h1>
+      <button id="lang" type="button" lang="fil">Filipino</button>
+    </div>
+    <p><span class="en">Number coding in Metro Manila and Baguio. This is not an MMDA site.</span><span class="fil" lang="fil">Number coding sa Metro Manila at Baguio. Hindi ito site ng MMDA.</span></p>
+    <fieldset id="plate">
+      <legend><span class="en">Last digit of your plate</span><span class="fil" lang="fil">Huling numero ng plaka mo</span></legend>
+    </fieldset>
+  </div>
+  <div id="answer" aria-live="polite">
+    <p><span class="en">Loading. If nothing appears, check <a href="https://www.facebook.com/MMDAPH">the MMDA's Facebook page</a>.</span><span class="fil" lang="fil">Naglo-load. Kung walang lumabas, tingnan ang <a href="https://www.facebook.com/MMDAPH">Facebook page ng MMDA</a>.</span></p>
+  </div>
+  <div class="when">
+    <label for="at"><span class="en">When are you driving?</span><span class="fil" lang="fil">Kailan ka lalabas?</span></label>
+    <input id="at" type="datetime-local">
+    <button id="now" type="button"><span class="en">Now</span><span class="fil" lang="fil">Ngayon</span></button>
+    <p id="sticker"></p>
+  </div>
+</header>
+<main>
+  <section class="areas">
+    <div>
+      <h2><span class="en">Which areas have coding?</span><span class="fil" lang="fil">Aling lugar ang may coding?</span></h2>
+      <p><span class="en">Number coding keeps your car off the road one weekday a week. The hours depend on who runs the road. Tap a name to see the ordinance and sources behind it.</span><span class="fil" lang="fil">Sa number coding, may isang araw bawat linggo na bawal lumabas ang sasakyan mo. Depende ang oras sa kung sino ang may hawak ng kalsada. Pindutin ang pangalan para makita ang ordinansa at mga source.</span></p>
+      <div id="areas"></div>
+    </div>
+    <figure>
+      <figcaption>
+        <h3><span class="en">What the colors mean</span><span class="fil" lang="fil">Ibig sabihin ng mga kulay</span></h3>
+        <ul id="key"></ul>
+      </figcaption>
+      <svg id="map" aria-hidden="true"></svg>
+      <p class="small"><span class="en">Map</span><span class="fil" lang="fil">Mapa</span>: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+    </figure>
+  </section>
+  <section class="off">
+    <div>
+      <h2><span class="en">No coding on these days</span><span class="fil" lang="fil">Walang coding sa mga araw na ito</span></h2>
+      <p><span class="en">Except in Baguio, where there is coding even on holidays.</span><span class="fil" lang="fil">Maliban sa Baguio, kung saan tuloy ang coding kahit holiday.</span></p>
+      <ol id="holidays"></ol>
+      <p class="small" id="missing"></p>
+    </div>
+    <div>
+      <h2><span class="en">Other times it was lifted</span><span class="fil" lang="fil">Iba pang araw na sinuspinde ito</span></h2>
+      <p><span class="en">Caught by a camera at one of these times? You can use this list when you contest the ticket. It starts in 2026 and may miss some days. Most local holidays, such as July 2 in Pasig, are not in it.</span><span class="fil" lang="fil">Nahuli ka ba ng camera sa mga oras na ito? Magagamit mo ang listahang ito sa protesta mo. Mula 2026 pa lang ito at maaaring may kulang. Wala rito ang karamihan ng mga lokal na holiday, gaya ng Hulyo 2 sa Pasig.</span></p>
+      <ol id="suspensions"></ol>
+    </div>
+  </section>
+  <section class="ticket">
+    <div>
+      <h2><span class="en">Got an NCAP (camera) ticket?</span><span class="fil" lang="fil">May natanggap kang NCAP (camera) ticket?</span></h2>
+      <ol class="steps en">
+        <li>Look at the evidence on the site of whoever sent the notice: <a href="https://mayhulika.mmda.gov.ph/">MMDA</a>, <a href="https://www.gomanila.com/nocontact">Manila</a>, <a href="https://muntinlupacity.nocontact.ph/">Muntinlupa</a>, <a href="https://nocontact.quezoncity.gov.ph/">Quezon City</a> or <a href="https://nocontact.sanjuancity.gov.ph/">San Juan</a>. The fine for coding is P500.</li>
+        <li>Pay within 10 working days after you receive the notice. If you want to contest it instead, file within 10 days if it came from the <a href="https://mayhulika.mmda.gov.ph/faq">MMDA</a>, or within 10 working days if it came from a <a href="https://nocontact.quezoncity.gov.ph/faqs">city</a>.</li>
+        <li>If you do neither, you can no longer contest it, and you can't renew the car's registration until you pay.</li>
+      </ol>
+      <ol class="steps fil" lang="fil">
+        <li>Tingnan ang ebidensya sa site ng nagpadala ng notice: <a href="https://mayhulika.mmda.gov.ph/">MMDA</a>, <a href="https://www.gomanila.com/nocontact">Manila</a>, <a href="https://muntinlupacity.nocontact.ph/">Muntinlupa</a>, <a href="https://nocontact.quezoncity.gov.ph/">Quezon City</a> o <a href="https://nocontact.sanjuancity.gov.ph/">San Juan</a>. P500 ang multa sa coding.</li>
+        <li>Magbayad sa loob ng 10 working days mula nang matanggap mo ang notice. Kung magpoprotesta ka, gawin ito sa loob ng 10 araw kung galing ito sa <a href="https://mayhulika.mmda.gov.ph/faq">MMDA</a>, o sa loob ng 10 working days kung galing sa <a href="https://nocontact.quezoncity.gov.ph/faqs">lungsod</a>.</li>
+        <li>Kung wala kang ginawa sa dalawa, hindi mo na ito makokontra, at hindi mo mare-renew ang rehistro ng sasakyan hangga't hindi ito bayad.</li>
+      </ol>
+      <p class="small"><span class="en">MMDA cameras catch coding. Expect city cameras to catch it too: number coding comes first on San Juan's <a href="https://www.sanjuancity.gov.ph/Makabagong_SJ_Selected_Announcement/2468/metro-manila-traffic-code-of-2023">list of NCAP fines</a>.</span><span class="fil" lang="fil">Nahuhuli ng mga camera ng MMDA ang coding. Asahan mong nahuhuli rin ito ng mga camera ng lungsod: number coding ang una sa <a href="https://www.sanjuancity.gov.ph/Makabagong_SJ_Selected_Announcement/2468/metro-manila-traffic-code-of-2023">listahan ng multa sa NCAP</a> ng San Juan.</span></p>
+    </div>
+    <div>
+      <h2><span class="en">Who is exempt?</span><span class="fil" lang="fil">Sino ang exempted?</span></h2>
+      <p><span class="en">The first two lists are for MMDA roads and cities that use the <a href="https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf">Metro Manila Traffic Code of 2023</a> (PDF, 119 MB). Makati, Mandaluyong and Baguio have their own lists. Makati's and Baguio's don't name public transport, TNVS or vehicles carrying goods, so don't count on an exemption there.</span><span class="fil" lang="fil">Para sa MMDA roads at sa mga lungsod na gumagamit ng <a href="https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf">Metro Manila Traffic Code of 2023</a> (PDF, 119 MB) ang unang dalawang listahan. May sariling listahan ang Makati, Mandaluyong at Baguio. Wala sa listahan ng Makati at Baguio ang pampublikong sasakyan, TNVS at mga sasakyang may dalang bilihin, kaya huwag umasa na exempted ka roon.</span></p>
+      <ul id="exempt"></ul>
+      <h3><span class="en">Not exempt, or not sure</span><span class="fil" lang="fil">Hindi exempted, o hindi sigurado</span></h3>
+      <ul id="not-exempt"></ul>
+      <h3><span class="en">Exemptions in some cities only</span><span class="fil" lang="fil">Exempted sa ilang lungsod lang</span></h3>
+      <ul id="city-exempt"></ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <p><strong><span class="en">This is not an MMDA or government site.</span><span class="fil" lang="fil">Hindi ito site ng MMDA o ng gobyerno.</span></strong> <span class="en">Every rule comes from an ordinance, an official post or a news report, and all of them are linked. If nobody has rechecked a rule for 180 days, the answer here becomes "We can't say".</span><span class="fil" lang="fil">Galing ang bawat patakaran sa ordinansa, opisyal na post o balita, at may link ang lahat. Kapag 180 araw nang hindi natitingnan ang isang patakaran, "Hindi namin masabi" na ang sagot dito.</span></p>
+  <p><a href="https://github.com/princewagan/ph-number-coding/issues/new/choose"><span class="en">Something wrong? Tell us on GitHub</span><span class="fil" lang="fil">May mali? Sabihin sa amin sa GitHub</span></a> ·&nbsp; <a href="https://github.com/princewagan/ph-number-coding"><span class="en">Free data and code</span><span class="fil" lang="fil">Libreng data at code</span></a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

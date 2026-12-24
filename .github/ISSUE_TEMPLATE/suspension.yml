@@ -1,0 +1,24 @@
+name: Coding was lifted / May suspension
+description: Coding was suspended on a day that isn't in the list.
+title: 'Suspension: '
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where? / Saan?
+      placeholder: MMDA, Makati, Baguio...
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When, and which hours? / Kailan, at anong oras?
+      placeholder: 14 August 2026, from 10:30 AM
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official advisory or a news report / Link sa opisyal na abiso o balita
+    validations:
+      required: true

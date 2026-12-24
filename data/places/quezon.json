@@ -1,0 +1,34 @@
+{
+  "id": "quezon",
+  "name": "Quezon City",
+  "status": "mmda",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. SP-3172, S-2023, Section 12",
+  "text": {
+    "en": "Same hours as the MMDA, on any road or highway in the city.",
+    "fil": "Kapareho ng oras ng MMDA, sa kahit anong kalsada sa lungsod."
+  },
+  "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras have been back since October 2026.",
+    "fil": "Ibinalik ng lungsod ang mga camera nito noong Oktubre 2026.",
+    "source": {
+      "type": "news",
+      "publisher": "The Philippine Star",
+      "date": "2026-10-06",
+      "url": "https://www.philstar.com/nation/2026/10/06/2561208/paraaque-also-defers-ncap",
+      "quote": "The local governments of Manila, Muntinlupa, Quezon City and San Juan restored NCAP"
+    }
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "Quezon City Council (PDF, 11 MB)",
+      "date": "2023-03-13",
+      "url": "https://quezoncity.gov.ph/wp-content/uploads/2023/09/SP-3172-S-2023.pdf",
+      "quote": "The operation on any road or highway shall be prohibited from 7:00 AM to 10:00 AM and 5:00 PM to 8:00 PM for the following motor vehicles"
+    }
+  ]
+}

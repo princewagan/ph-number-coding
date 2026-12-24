@@ -1,0 +1,31 @@
+{
+  "id": "pateros",
+  "name": "Pateros",
+  "status": "unknown",
+  "confidence": "low",
+  "checked": "2026-12-24",
+  "law": null,
+  "text": {
+    "en": "Not confirmed. A 2019 report says Pateros had no coding. In March 2024 the mayor said that if the MMDA says there is coding, every city will have it. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. Ayon sa isang ulat noong 2019, walang coding sa Pateros. Noong Marso 2024, sinabi ng mayor na kung sinabi ng MMDA na may coding, may coding ang lahat. Para sigurado, sundin ang oras ng MMDA."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin, quoting the mayor",
+      "date": "2024-03-15",
+      "url": "https://mb.com.ph/2024/3/15/pateros-to-no-longer-file-appeal-to-reverse-sc-decision-barring-lg-us-from-issuing-ov-rs",
+      "quote": "Pag sinabi ng MMDA na may color coding, may color coding lahat."
+    },
+    {
+      "type": "news",
+      "publisher": "Philippine Daily Inquirer, citing the MMDA",
+      "date": "2019-07-03",
+      "url": "https://newsinfo.inquirer.net/1137079/pasigs-axing-of-odd-even-policy-hailed",
+      "quote": "All other Metro cities, except Navotas, Pateros, Marikina, Taguig and Muntinlupa, were implementing the MMDA’s number-coding scheme."
+    }
+  ]
+}

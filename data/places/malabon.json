@@ -1,0 +1,24 @@
+{
+  "id": "malabon",
+  "name": "Malabon",
+  "status": "unknown",
+  "confidence": "low",
+  "checked": "2026-12-24",
+  "law": "City Ordinance No. 03-2023",
+  "text": {
+    "en": "Not confirmed. The city adopted single ticketing in 2023, but its text isn't online and older lists disagree. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. In-adopt ng lungsod ang single ticketing noong 2023, pero wala sa internet ang teksto at magkakaiba ang mga lumang listahan. Para sigurado, sundin ang oras ng MMDA."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2024-04-01",
+      "url": "https://mb.com.ph/2024/4/1/malabon-lgu-implements-single-ticketing-system",
+      "quote": "The system is mandated under City Ordinance No. 03-2023"
+    }
+  ]
+}

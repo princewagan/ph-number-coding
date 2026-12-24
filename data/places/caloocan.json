@@ -1,0 +1,40 @@
+{
+  "id": "caloocan",
+  "name": "Caloocan",
+  "status": "mmda",
+  "confidence": "medium",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 1016, Series of 2023",
+  "text": {
+    "en": "Same hours as the MMDA. The city adopted the Metro Manila Traffic Code, but only the title of its ordinance is online.",
+    "fil": "Kapareho ng oras ng MMDA. In-adopt ng lungsod ang Metro Manila Traffic Code, pero pamagat lang ng ordinansa ang nasa internet."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "official",
+      "publisher": "Caloocan City, list of ordinances",
+      "date": "2023",
+      "url": "https://caloocancity.gov.ph/sp-ordinances/",
+      "quote": "Ordinance No. 1016 S. 2023",
+      "via": "search engine"
+    },
+    {
+      "type": "official",
+      "publisher": "Caloocan City, advisory",
+      "date": null,
+      "url": "https://caloocancity.gov.ph/news-category/advisory-expanded-number-coding-scheme/",
+      "quote": "suspendido po ang pagpapatupad ng expanded number coding scheme sa buong Metro Manila, kasama ang Lungsod ng Caloocan, ayon sa MMDA",
+      "via": "search engine"
+    },
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2023-09-12",
+      "url": "https://mb.com.ph/2023/9/11/caloocan-gov-t-issue-10-sts-devices-to-city-police",
+      "quote": "This involves establishing consistent fines and penalties for typical traffic violations (disregarding traffic signs, Illegal parking (attended and unattended), number coding)"
+    }
+  ]
+}

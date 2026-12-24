@@ -1,0 +1,23 @@
+name: A rule is wrong / May maling patakaran
+description: A place has a different rule, or we say "not confirmed" and you have proof.
+title: 'Rule: '
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where? / Saan?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is the correct rule? / Ano ang tamang patakaran?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the ordinance or an official post / Link sa ordinansa o opisyal na post
+      description: We need this. Experience on the road is not enough. / Kailangan ito. Hindi sapat ang karanasan sa kalsada.
+    validations:
+      required: true

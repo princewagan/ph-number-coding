@@ -1,0 +1,82 @@
+{
+  "id": "baguio",
+  "name": "Baguio",
+  "status": "own",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 1, Series of 2003, as amended",
+  "text": {
+    "en": "Outside Metro Manila, with its own rule: 7 AM to 7 PM inside the coding zone in the city center, no window hours. The roads along the edge of the zone are not covered. It stays on during holidays, and tourists are not exempt.",
+    "fil": "Nasa labas ito ng Metro Manila at may sariling patakaran: 7 AM hanggang 7 PM sa loob ng coding zone sa sentro ng lungsod, walang window hours. Hindi sakop ang mga kalsada sa gilid ng zone. Tuloy kahit holiday, at hindi exempted ang turista."
+  },
+  "rules": [
+    {
+      "from": "2026-01-01",
+      "to": null,
+      "days": {
+        "mon": [
+          1,
+          2
+        ],
+        "tue": [
+          3,
+          4
+        ],
+        "wed": [
+          5,
+          6
+        ],
+        "thu": [
+          7,
+          8
+        ],
+        "fri": [
+          9,
+          0
+        ]
+      },
+      "hours": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "holidays": "applies",
+      "fine": null
+    }
+  ],
+  "ncap": {
+    "status": "not-checked"
+  },
+  "sources": [
+    {
+      "type": "official",
+      "publisher": "City of Baguio",
+      "date": "2026-12-24",
+      "url": "https://visita.baguio.gov.ph/",
+      "quote": "Weekdays 7AM–7PM, by last plate digit. Tourists are NOT exempt, and it applies on holidays too."
+    },
+    {
+      "type": "official",
+      "publisher": "City of Baguio, on Ordinance No. 001-2003",
+      "date": "2026-12-22",
+      "url": "https://main.baguio.gov.ph/media/announcements/gEjYkzbm/no-holiday-for-number-coding",
+      "quote": "Number Coding is from 7AM to 7 PM, covering major roads of the central business district.",
+      "via": "browser"
+    },
+    {
+      "type": "news",
+      "publisher": "GMA News, quoting the city",
+      "date": "2024-06-11",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/909778/baguio-city-to-implement-number-coding-scheme-of-june-12-17-holidays/story/",
+      "quote": "The roads comprising the perimeter line shall be considered as outside the number coding zone."
+    },
+    {
+      "type": "news",
+      "publisher": "BusinessWorld",
+      "date": "2026-04-28",
+      "url": "https://www.bworldonline.com/the-nation/2026/04/28/746258/number-coding-back-for-private-cars-in-baguio/",
+      "quote": "Number coding for private vehicles resumed in Baguio City on Monday"
+    }
+  ]
+}

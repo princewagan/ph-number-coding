@@ -1,0 +1,56 @@
+{
+  "id": "taguig",
+  "name": "Taguig",
+  "status": "none",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 24, Series of 2023",
+  "text": {
+    "en": "No number coding on city roads, including BGC and the 10 EMBO barangays. It's written in the city's ordinance. C5 and C6 still have MMDA coding. The MMDA also said in February 2026 that all national roads have coding, so be careful on East Service Road and M.L. Quezon Avenue, which it named in 2018.",
+    "fil": "Walang number coding sa mga kalsada ng lungsod, pati sa BGC at sa 10 EMBO barangay. Nakasulat ito sa ordinansa. May coding pa rin ang MMDA sa C5 at C6. Sabi rin ng MMDA noong Pebrero 2026, may coding sa lahat ng national road, kaya mag-ingat sa East Service Road at M.L. Quezon Avenue, na binanggit nito noong 2018."
+  },
+  "mainRoads": [
+    "C5",
+    "C6"
+  ],
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "Taguig City Council, fines table, row for Section 12 (Number Coding Scheme)",
+      "date": "2023-03-07",
+      "url": "https://sp.taguig.gov.ph/pdf/codified/tmc/Ord.24-2023.pdf",
+      "quote": "Not applicable in Taguig City"
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2025-09-09",
+      "url": "https://x.com/MMDA/status/1965308874564796708",
+      "quote": "Wala pong number coding sa Taguig city maliban sa C5 and C6."
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2026-02-10",
+      "url": "https://x.com/MMDA/status/2021033295690203334",
+      "quote": "All national roads ay may number coding"
+    },
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin, on a city advisory",
+      "date": "2023-11-19",
+      "url": "https://mb.com.ph/2023/11/18/taguig-s-new-barangays-covered-by-no-number-coding-policy",
+      "quote": "the 10 new barangays under its jurisdiction are covered by all road traffic regulations including the no-number coding policy"
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2018-07-05",
+      "url": "https://x.com/mmda/status/1014717286391746560",
+      "quote": "Wala pong coding sa Taguig Maliban lang po sa C5,East service Road, and M.L. Quezon."
+    }
+  ]
+}

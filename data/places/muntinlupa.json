@@ -1,0 +1,60 @@
+{
+  "id": "muntinlupa",
+  "name": "Muntinlupa",
+  "status": "unknown",
+  "confidence": "low",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 2023-055",
+  "text": {
+    "en": "Not confirmed. The city said in January 2025 that only Alabang-Zapote Road has coding. The MMDA said in January 2026 that Commerce Avenue and Madrigal Avenue have it too. But the city's 2023 ordinance lists number coding with a P500 fine, and its cameras came back in October 2026. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. Sabi ng lungsod noong Enero 2025, sa Alabang-Zapote Road lang may coding. Sabi ng MMDA noong Enero 2026, may coding din sa Commerce Avenue at Madrigal Avenue. Pero nasa ordinansa ng lungsod noong 2023 ang number coding, na may multang P500, at ibinalik nito ang mga camera noong Oktubre 2026. Para sigurado, sundin ang oras ng MMDA."
+  },
+  "mainRoads": [
+    "Alabang-Zapote Road",
+    "Commerce Avenue",
+    "Madrigal Avenue"
+  ],
+  "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras have been back since October 5, 2026.",
+    "fil": "Ibinalik ng lungsod ang mga camera nito noong Oktubre 5, 2026.",
+    "source": {
+      "type": "news",
+      "publisher": "The Philippine Star",
+      "date": "2026-10-06",
+      "url": "https://www.philstar.com/nation/2026/10/06/2561208/paraaque-also-defers-ncap",
+      "quote": "The local governments of Manila, Muntinlupa, Quezon City and San Juan restored NCAP"
+    }
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "City of Muntinlupa, fines table, P500",
+      "date": "2023-03-13",
+      "url": "https://muntinlupacity.gov.ph/wp-content/uploads/2023/03/Ordinance-No.-2023-055.pdf",
+      "quote": "Unified Vehicle Volume Reduction Program (Number Coding Scheme)"
+    },
+    {
+      "type": "official",
+      "publisher": "City of Muntinlupa on X",
+      "date": "2025-01-14",
+      "url": "https://x.com/OFFICIALMUNTI/status/1879037476532273553",
+      "quote": "There is no coding in Muntinlupa. The coding scheme applies only to Alabang-Zapote Road from 7 a.m. to 10 a.m. and 5 p.m. to 8 p.m."
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2026-01-10",
+      "url": "https://x.com/MMDA/status/2009955579704553685",
+      "quote": "Alabang-Zapote Road (right after SnR going to Las Piñas), Commerce Ave. and Madrigal Ave. follows the MMDA Coding Scheme."
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2025-08-05",
+      "url": "https://x.com/MMDA/status/1952634353877717094",
+      "quote": "Wala pong coding sa Muntinlupa maliban sa Alabang Zapote road hanggang Commerce Ave. at Madrigal."
+    }
+  ]
+}

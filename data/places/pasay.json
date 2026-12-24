@@ -1,0 +1,45 @@
+{
+  "id": "pasay",
+  "name": "Pasay",
+  "status": "mmda",
+  "confidence": "medium",
+  "checked": "2026-12-24",
+  "law": "City Ordinance No. 6248, Series of 2023",
+  "text": {
+    "en": "Same hours as the MMDA. The MMDA said in 2026 that NAIA Road has coding. The city said in 2024 that Domestic Road, Ninoy Aquino Avenue, Sales Road and parts of Airport Road and Buendia don't. To be safe, treat them as covered.",
+    "fil": "Kapareho ng oras ng MMDA. Sabi ng MMDA noong 2026, may coding sa NAIA Road. Sabi naman ng lungsod noong 2024, wala sa Domestic Road, Ninoy Aquino Avenue, Sales Road at ilang bahagi ng Airport Road at Buendia. Para sigurado, ituring mong may coding doon."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "official",
+      "publisher": "Pasay City",
+      "date": "2026-05-25",
+      "url": "https://pasay.gov.ph/pio-advisory/expanded-number-coding-scheme-suspendido/",
+      "quote": "Awtomatikong suspendido ang number coding tuwing regular at special non-working holidays."
+    },
+    {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2026-02-10",
+      "url": "https://x.com/MMDA/status/2021033295690203334",
+      "quote": "All national roads ay may number coding, kasama rito ang airport-vicinity roads tulad ng MIA Road na ngayon ay NAIA Road (sa ibaba)."
+    },
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin, on the city traffic office",
+      "date": "2024-07-23",
+      "url": "https://mb.com.ph/2024/7/22/article-2547",
+      "quote": "the number coding scheme in Pasay does not apply to certain roads which includes the Domestic Road, Ninoy Aquino Avenue, MIA Road, Sales Road, sections of Airport Road, and part of Buendia Avenue"
+    },
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2024-03-14",
+      "url": "https://mb.com.ph/2024/3/14/article-2010",
+      "quote": "City Ordinance No. 6248, S2023 adopting the Metro Manila Traffic Code (MMTC)"
+    }
+  ]
+}

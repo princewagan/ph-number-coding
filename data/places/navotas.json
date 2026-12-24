@@ -1,0 +1,31 @@
+{
+  "id": "navotas",
+  "name": "Navotas",
+  "status": "unknown",
+  "confidence": "low",
+  "checked": "2026-12-24",
+  "law": "City Ordinance No. 2023-15",
+  "text": {
+    "en": "Not confirmed. The MMDA said in 2019 that Navotas had no coding, but the city changed its traffic code in 2023 and its text isn't online. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. Sabi ng MMDA noong 2019, walang coding sa Navotas, pero binago ng lungsod ang traffic code nito noong 2023 at wala sa internet ang teksto. Para sigurado, sundin ang oras ng MMDA."
+  },
+  "ncap": {
+    "status": "none-found"
+  },
+  "sources": [
+    {
+      "type": "news",
+      "publisher": "Philippine Daily Inquirer, quoting the MMDA",
+      "date": "2019-03-26",
+      "url": "https://newsinfo.inquirer.net/1100044/mmda-no-more-window-hours-in-all-cities-in-metro-manila",
+      "quote": "yung mga walang coding [like yung] Marikina, Taguig [at] Navotas"
+    },
+    {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2023-08-13",
+      "url": "https://mb.com.ph/2023/8/13/navotas-gov-t-to-implement-no-confiscation-policy-on-driver-s-licenses-of-traffic-law-violatiors",
+      "quote": "City Ordinance No. 2023-15"
+    }
+  ]
+}

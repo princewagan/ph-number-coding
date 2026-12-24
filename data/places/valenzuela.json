@@ -1,0 +1,41 @@
+{
+  "id": "valenzuela",
+  "name": "Valenzuela",
+  "status": "mmda",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 1083, Series of 2023",
+  "text": {
+    "en": "Same hours as the MMDA. The city says it applies the rule on its main roads.",
+    "fil": "Kapareho ng oras ng MMDA. Ayon sa lungsod, ipinatutupad ito sa mga pangunahing kalsada."
+  },
+  "ncap": {
+    "status": "paused",
+    "since": "2026-10-05",
+    "en": "City cameras are suspended until further notice because of road work.",
+    "fil": "Suspendido muna ang mga camera ng lungsod dahil sa mga ginagawang kalsada.",
+    "source": {
+      "type": "news",
+      "publisher": "The Philippine Star",
+      "date": "2026-10-05",
+      "url": "https://www.philstar.com/nation/2026/10/05/2561029/valenzuela-postpones-ncap-amid-road-works",
+      "quote": "He said the NCAP suspension would remain in effect until further notice."
+    }
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "Valenzuela City Council (PDF, 24 MB)",
+      "date": "2023-02-27",
+      "url": "https://sanggunian.valenzuela.gov.ph/wp-content/uploads/2026/08/O-1083-2023.pdf",
+      "quote": "the operation on any road or highway shall be prohibited from 7:00 AM to 10:00 AM and 5:00 PM to 8:00 PM"
+    },
+    {
+      "type": "official",
+      "publisher": "Valenzuela City on X",
+      "date": "2026-05-06",
+      "url": "https://x.com/valenzuelacity/status/2052031748134113675",
+      "quote": "Narito ang gabay para sa Expanded Number Coding Scheme na ipinatutupad sa mga pangunahing lansangan ng Valenzuela City."
+    }
+  ]
+}

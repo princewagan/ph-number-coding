@@ -1,0 +1,1706 @@
+{
+ "license": "Data: CC BY 4.0, ph-number-coding contributors. Quotes belong to their publishers.",
+ "places": [
+  {
+   "id": "mmda",
+   "name": "MMDA main roads",
+   "status": "own",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Metro Manila Traffic Code of 2023, Section 12",
+   "text": {
+    "en": "EDSA, C5, Roxas Boulevard, Commonwealth and the other main and national roads of Metro Manila. SLEX, Skyway, NAIAX and other expressways have no coding, but it applies again once you exit.",
+    "fil": "EDSA, C5, Roxas Boulevard, Commonwealth at iba pang pangunahing kalsada at national road sa Metro Manila. Walang coding sa SLEX, Skyway, NAIAX at iba pang expressway, pero may coding ulit paglabas mo."
+   },
+   "rules": [
+    {
+     "from": "2022-08-15",
+     "to": null,
+     "days": {
+      "mon": [
+       1,
+       2
+      ],
+      "tue": [
+       3,
+       4
+      ],
+      "wed": [
+       5,
+       6
+      ],
+      "thu": [
+       7,
+       8
+      ],
+      "fri": [
+       9,
+       0
+      ]
+     },
+     "hours": [
+      [
+       "07:00",
+       "10:00"
+      ],
+      [
+       "17:00",
+       "20:00"
+      ]
+     ],
+     "holidays": "suspended",
+     "fine": 500
+    }
+   ],
+   "ncap": {
+    "status": "active",
+    "since": "2025-05-26",
+    "en": "MMDA cameras also catch coding violations.",
+    "fil": "Nahuhuli rin ng camera ng MMDA ang coding violation.",
+    "source": {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2025-09-11",
+     "url": "https://x.com/MMDA/status/1965890799868182805",
+     "quote": "Kasama po sa hinuhuli ng NCAP ang number coding violation."
+    }
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "Metro Manila Traffic Code of 2023, UP Law Center copy (PDF, 119 MB)",
+     "date": "2023-02-01",
+     "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+     "quote": "the operation on any road or highway shall be prohibited from 7:00 AM to 10:00 AM and 5:00 PM to 8:00 PM"
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2026-04-13",
+     "url": "https://x.com/MMDA/status/2043476891047452997",
+     "quote": "Implemented po ang Number Coding Scheme mula 7:00 a.m. to 10:00 a.m. and 5:00 p.m. to 8:00 p.m. on weekdays except holidays."
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2026-02-10",
+     "url": "https://x.com/MMDA/status/2021033295690203334",
+     "quote": "All national roads ay may number coding, kasama rito ang airport-vicinity roads tulad ng MIA Road na ngayon ay NAIA Road (sa ibaba). Ang NAIA expressway, Skyway, SLEX, at iba pang expressways naman ay walang number coding."
+    },
+    {
+     "type": "official",
+     "publisher": "PTV News, on MMDA Resolution No. 22-14",
+     "date": "2022-08-11",
+     "url": "https://ptvnews.ph/mmda-to-implement-expanded-number-coding-scheme-on-aug-15/",
+     "quote": "Meanwhile, existing number coding ordinances of the respective local government units will prevail on secondary roads."
+    },
+    {
+     "type": "news",
+     "publisher": "DZRH",
+     "date": "2026-11-03",
+     "url": "https://www.dzrh.com.ph/post/mmda-resumes-number-coding-scheme-in-metro-manila",
+     "quote": "Motorists may travel during the designated window hours from 10:01 a.m. to 4:59 p.m. and from 8:01 p.m. to 6:59 a.m. the following day."
+    }
+   ]
+  },
+  {
+   "id": "caloocan",
+   "name": "Caloocan",
+   "status": "mmda",
+   "confidence": "medium",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 1016, Series of 2023",
+   "text": {
+    "en": "Same hours as the MMDA. The city adopted the Metro Manila Traffic Code, but only the title of its ordinance is online.",
+    "fil": "Kapareho ng oras ng MMDA. In-adopt ng lungsod ang Metro Manila Traffic Code, pero pamagat lang ng ordinansa ang nasa internet."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "publisher": "Caloocan City, list of ordinances",
+     "date": "2023",
+     "url": "https://caloocancity.gov.ph/sp-ordinances/",
+     "quote": "Ordinance No. 1016 S. 2023",
+     "via": "search engine"
+    },
+    {
+     "type": "official",
+     "publisher": "Caloocan City, advisory",
+     "date": null,
+     "url": "https://caloocancity.gov.ph/news-category/advisory-expanded-number-coding-scheme/",
+     "quote": "suspendido po ang pagpapatupad ng expanded number coding scheme sa buong Metro Manila, kasama ang Lungsod ng Caloocan, ayon sa MMDA",
+     "via": "search engine"
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin",
+     "date": "2023-09-12",
+     "url": "https://mb.com.ph/2023/9/11/caloocan-gov-t-issue-10-sts-devices-to-city-police",
+     "quote": "This involves establishing consistent fines and penalties for typical traffic violations (disregarding traffic signs, Illegal parking (attended and unattended), number coding)"
+    }
+   ]
+  },
+  {
+   "id": "las-pinas",
+   "name": "Las Piñas",
+   "status": "mmda",
+   "confidence": "medium",
+   "checked": "2026-12-24",
+   "law": null,
+   "text": {
+    "en": "Same hours as the MMDA. The city suspended coding for Holy Week in April 2025, so it was in force then. A Friendship Route sticker doesn't exempt you.",
+    "fil": "Kapareho ng oras ng MMDA. Sinuspinde ito ng lungsod noong Semana Santa ng Abril 2025, kaya umiiral ito noon. Hindi exempted ang may Friendship Route sticker."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "publisher": "Las Piñas City Update on X",
+     "date": "2023-09-12",
+     "url": "https://x.com/pinas_city/status/1701465146852544660",
+     "quote": "Number coding hours in Las Piñas from 7AM to 10AM and 5PM to 8PM. Frienship stickers are not exempted from coding hours."
+    },
+    {
+     "type": "news",
+     "publisher": "Metro News Central",
+     "date": "2025-04",
+     "url": "https://metronewscentral.net/las-pinas/metro-cities/las-pinas-suspends-number-coding-scheme",
+     "quote": "City Government has announced the suspension of the Expanded Number Coding Scheme for two days in observance of Holy Week."
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin",
+     "date": "2022-09-09",
+     "url": "https://mb.com.ph/2022/09/09/las-pinas-friendship-route-stickers-do-not-exempt-motorists-from-number-coding-scheme-mayor-aguilar",
+     "quote": "the city prohibits vehicles with license plates ending in numbers in 1 and 2 on Mondays, 3 and 4 on Tuesdays, 5 and 6 on Wednesdays, 7 and 8 on Thursdays, and 9 and 0 on Fridays from 7-10 a.m. and 5-8 p.m."
+    }
+   ]
+  },
+  {
+   "id": "makati",
+   "name": "Makati",
+   "status": "own",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "City Ordinance No. 2003-089",
+   "text": {
+    "en": "Makati has its own rule: 7 AM to 7 PM with no window hours. The city lifts it on holidays and announces other suspensions itself. On EDSA the MMDA hours apply. On other big roads inside the city, such as Osmeña Highway, follow the city's hours to be safe. The 10 EMBO barangays now belong to Taguig, so this rule no longer covers them.",
+    "fil": "May sariling patakaran ang Makati: 7 AM hanggang 7 PM, walang window hours. Walang coding kapag holiday, at ang lungsod mismo ang nag-aanunsyo ng ibang suspensyon. Sa EDSA, oras ng MMDA ang sinusunod. Sa ibang malaking kalsada sa loob ng lungsod, gaya ng Osmeña Highway, sundin ang oras ng lungsod para sigurado. Nasa Taguig na ang 10 EMBO barangay, kaya hindi na sila sakop nito."
+   },
+   "mainRoads": [
+    "EDSA"
+   ],
+   "rules": [
+    {
+     "from": "2022-03-16",
+     "to": null,
+     "days": {
+      "mon": [
+       1,
+       2
+      ],
+      "tue": [
+       3,
+       4
+      ],
+      "wed": [
+       5,
+       6
+      ],
+      "thu": [
+       7,
+       8
+      ],
+      "fri": [
+       9,
+       0
+      ]
+     },
+     "hours": [
+      [
+       "07:00",
+       "19:00"
+      ]
+     ],
+     "holidays": "suspended",
+     "fine": 500
+    }
+   ],
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2026-04-15",
+     "url": "https://x.com/MMDA/status/2044237013839380870",
+     "quote": "*MAKATI CITY - 7AM to 7PM / NO WINDOW HOURS."
+    },
+    {
+     "type": "official",
+     "publisher": "Makati Traffic on X",
+     "date": "2026-04-08",
+     "url": "https://x.com/MakatiTraffic/status/2041791980037173648",
+     "quote": "The number coding scheme is automatically suspended during holidays."
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin",
+     "date": "2026-10-29",
+     "url": "https://mb.com.ph/2026/10/29/makati-warns-vs-coding-scheme-misinformation",
+     "quote": "Under the ordinance, the number coding scheme runs from 7 a.m. to 7 p.m. on weekdays, with no window hours."
+    }
+   ]
+  },
+  {
+   "id": "malabon",
+   "name": "Malabon",
+   "status": "unknown",
+   "confidence": "low",
+   "checked": "2026-12-24",
+   "law": "City Ordinance No. 03-2023",
+   "text": {
+    "en": "Not confirmed. The city adopted single ticketing in 2023, but its text isn't online and older lists disagree. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. In-adopt ng lungsod ang single ticketing noong 2023, pero wala sa internet ang teksto at magkakaiba ang mga lumang listahan. Para sigurado, sundin ang oras ng MMDA."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin",
+     "date": "2024-04-01",
+     "url": "https://mb.com.ph/2024/4/1/malabon-lgu-implements-single-ticketing-system",
+     "quote": "The system is mandated under City Ordinance No. 03-2023"
+    }
+   ]
+  },
+  {
+   "id": "mandaluyong",
+   "name": "Mandaluyong",
+   "status": "mmda",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 892, Series of 2022, and No. 917, Series of 2023",
+   "text": {
+    "en": "Same hours as the MMDA, on all national and city roads.",
+    "fil": "Kapareho ng oras ng MMDA, sa lahat ng national at city road."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "Mandaluyong City Council",
+     "date": "2022-09-02",
+     "url": "https://mandaluyongcitycouncil.com/storage/legislative/attachments/OrdinanceNo_892_S-2022_English.pdf",
+     "quote": "in all national or city roads within the jurisdiction of the City of Mandaluyong"
+    },
+    {
+     "type": "law",
+     "publisher": "Mandaluyong City Council",
+     "date": "2023-02-27",
+     "url": "https://mandaluyongcitycouncil.com/storage/legislative/attachments/OrdinanceNo_917_S-2023_English.pdf",
+     "quote": "This Ordinance shall be implemented on all major roads, secondary or other roads and thoroughfares in the territorial jurisdiction of the City of Mandaluyong"
+    }
+   ]
+  },
+  {
+   "id": "manila",
+   "name": "Manila",
+   "status": "mmda",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 8958 (2023)",
+   "text": {
+    "en": "Same hours as the MMDA. The city adopted the Metro Manila Traffic Code.",
+    "fil": "Kapareho ng oras ng MMDA. In-adopt ng lungsod ang Metro Manila Traffic Code."
+   },
+   "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras have been back since October 5, 2026, with only warnings at first.",
+    "fil": "Ibinalik ng lungsod ang mga camera nito noong Oktubre 5, 2026. Babala lang muna sa simula.",
+    "source": {
+     "type": "news",
+     "publisher": "GMA News",
+     "date": "2026-10-05",
+     "url": "https://www.gmanetwork.com/news/topstories/metro/1004752/motorists-wary-as-ncap-implementation-starts-in-parts-of-metro-manila/story/",
+     "quote": "In Manila, authorities said the initial rollout on Monday was being conducted as a dry run"
+    }
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "City Council of Manila",
+     "date": "2023-05-23",
+     "url": "https://citycouncilofmanila.com.ph/wp-content/uploads/2023/05/ORDINANCE-NO.-8958.pdf",
+     "quote": "AN ORDINANCE ADOPTING THE JOINT METRO MANILA TRAFFIC CIRCULAR SERIES OF 2023, THE ESTABLISHMENT OF THE METRO MANILA TRAFFIC CODE OF 2023, EXCEPT SECTION 38 THEREOF"
+    },
+    {
+     "type": "official",
+     "publisher": "City of Manila",
+     "date": "2024-01-15",
+     "url": "https://manila.gov.ph/traffic-advisory-all-motorists-are-reminded-of-the-expanded-number-coding-scheme-by-the-mmda-implemented-in-the-city-of-manila/",
+     "quote": "All motorists are reminded of the Expanded Number Coding Scheme by the MMDA implemented in the City of Manila",
+     "via": "search engine"
+    }
+   ]
+  },
+  {
+   "id": "marikina",
+   "name": "Marikina",
+   "status": "none",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 011, Series of 2026",
+   "text": {
+    "en": "No number coding on city roads. The city left it out of its traffic ordinance. Marcos Highway still has MMDA coding, from Katipunan to Town and Country. The MMDA also said in February 2026 that all national roads have coding, so be careful on other national roads in the city.",
+    "fil": "Walang number coding sa mga kalsada ng lungsod. Hindi ito isinama sa ordinansa. May coding pa rin ang MMDA sa Marcos Highway, mula Katipunan hanggang Town and Country. Sabi rin ng MMDA noong Pebrero 2026, may coding sa lahat ng national road, kaya mag-ingat sa iba pang national road sa lungsod."
+   },
+   "mainRoads": [
+    "Marcos Highway"
+   ],
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "City of Marikina",
+     "date": "2026-03-23",
+     "url": "https://fdpp.marikina.gov.ph/file/ordinance/ORDINANCE%20NO.%20011,%20SERIES%20OF%202026.pdf",
+     "quote": "This Ordinance shall not adopt the pertinent provisions relating to the Number Coding System, and the Light Truck Ban."
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2025-05-16",
+     "url": "https://x.com/MMDA/status/1923135444964765913",
+     "quote": "Wala pong coding sa Marikina. Except sa Marcos Highway may coding po simula Katipunan to Town and Country."
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2026-02-10",
+     "url": "https://x.com/MMDA/status/2021033295690203334",
+     "quote": "All national roads ay may number coding"
+    }
+   ]
+  },
+  {
+   "id": "muntinlupa",
+   "name": "Muntinlupa",
+   "status": "unknown",
+   "confidence": "low",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 2023-055",
+   "text": {
+    "en": "Not confirmed. The city said in January 2025 that only Alabang-Zapote Road has coding. The MMDA said in January 2026 that Commerce Avenue and Madrigal Avenue have it too. But the city's 2023 ordinance lists number coding with a P500 fine, and its cameras came back in October 2026. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. Sabi ng lungsod noong Enero 2025, sa Alabang-Zapote Road lang may coding. Sabi ng MMDA noong Enero 2026, may coding din sa Commerce Avenue at Madrigal Avenue. Pero nasa ordinansa ng lungsod noong 2023 ang number coding, na may multang P500, at ibinalik nito ang mga camera noong Oktubre 2026. Para sigurado, sundin ang oras ng MMDA."
+   },
+   "mainRoads": [
+    "Alabang-Zapote Road",
+    "Commerce Avenue",
+    "Madrigal Avenue"
+   ],
+   "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras have been back since October 5, 2026.",
+    "fil": "Ibinalik ng lungsod ang mga camera nito noong Oktubre 5, 2026.",
+    "source": {
+     "type": "news",
+     "publisher": "The Philippine Star",
+     "date": "2026-10-06",
+     "url": "https://www.philstar.com/nation/2026/10/06/2561208/paraaque-also-defers-ncap",
+     "quote": "The local governments of Manila, Muntinlupa, Quezon City and San Juan restored NCAP"
+    }
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "City of Muntinlupa, fines table, P500",
+     "date": "2023-03-13",
+     "url": "https://muntinlupacity.gov.ph/wp-content/uploads/2023/03/Ordinance-No.-2023-055.pdf",
+     "quote": "Unified Vehicle Volume Reduction Program (Number Coding Scheme)"
+    },
+    {
+     "type": "official",
+     "publisher": "City of Muntinlupa on X",
+     "date": "2025-01-14",
+     "url": "https://x.com/OFFICIALMUNTI/status/1879037476532273553",
+     "quote": "There is no coding in Muntinlupa. The coding scheme applies only to Alabang-Zapote Road from 7 a.m. to 10 a.m. and 5 p.m. to 8 p.m."
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2026-01-10",
+     "url": "https://x.com/MMDA/status/2009955579704553685",
+     "quote": "Alabang-Zapote Road (right after SnR going to Las Piñas), Commerce Ave. and Madrigal Ave. follows the MMDA Coding Scheme."
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2025-08-05",
+     "url": "https://x.com/MMDA/status/1952634353877717094",
+     "quote": "Wala pong coding sa Muntinlupa maliban sa Alabang Zapote road hanggang Commerce Ave. at Madrigal."
+    }
+   ]
+  },
+  {
+   "id": "navotas",
+   "name": "Navotas",
+   "status": "unknown",
+   "confidence": "low",
+   "checked": "2026-12-24",
+   "law": "City Ordinance No. 2023-15",
+   "text": {
+    "en": "Not confirmed. The MMDA said in 2019 that Navotas had no coding, but the city changed its traffic code in 2023 and its text isn't online. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. Sabi ng MMDA noong 2019, walang coding sa Navotas, pero binago ng lungsod ang traffic code nito noong 2023 at wala sa internet ang teksto. Para sigurado, sundin ang oras ng MMDA."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "news",
+     "publisher": "Philippine Daily Inquirer, quoting the MMDA",
+     "date": "2019-03-26",
+     "url": "https://newsinfo.inquirer.net/1100044/mmda-no-more-window-hours-in-all-cities-in-metro-manila",
+     "quote": "yung mga walang coding [like yung] Marikina, Taguig [at] Navotas"
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin",
+     "date": "2023-08-13",
+     "url": "https://mb.com.ph/2023/8/13/navotas-gov-t-to-implement-no-confiscation-policy-on-driver-s-licenses-of-traffic-law-violatiors",
+     "quote": "City Ordinance No. 2023-15"
+    }
+   ]
+  },
+  {
+   "id": "paranaque",
+   "name": "Parañaque",
+   "status": "mmda",
+   "confidence": "medium",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 2023-07",
+   "text": {
+    "en": "Same hours as the MMDA. The city adopted the Metro Manila Traffic Code.",
+    "fil": "Kapareho ng oras ng MMDA. In-adopt ng lungsod ang Metro Manila Traffic Code."
+   },
+   "ncap": {
+    "status": "paused",
+    "since": "2026-10-06",
+    "en": "City cameras were postponed until further notice in October 2026.",
+    "fil": "Ipinagpaliban muna ng lungsod ang mga camera noong Oktubre 2026.",
+    "source": {
+     "type": "news",
+     "publisher": "Philippine Daily Inquirer",
+     "date": "2026-10-06",
+     "url": "https://newsinfo.inquirer.net/2318085/paranaque-defers-ncap-implementation",
+     "quote": "is not being implemented as of now"
+    }
+   },
+   "sources": [
+    {
+     "type": "official",
+     "publisher": "Parañaque City, list of ordinances",
+     "date": "2023",
+     "url": "https://paranaquecity.gov.ph/approved-ordinance/",
+     "quote": "AN ORDINANCE ADOPTING THE METRO MANILA TRAFFIC CODE OF 2023 UPDATING FOR THIS PURPOSE PERTINENT SECTIONS OF CITY ORDINANCE NO. 05-04",
+     "via": "search engine"
+    },
+    {
+     "type": "official",
+     "publisher": "Parañaque City, advisory for Labor Day",
+     "date": "2024-05",
+     "url": "https://paranaquecity.gov.ph/%F0%9D%90%93%F0%9D%90%91%F0%9D%90%80%F0%9D%90%85%F0%9D%90%85%F0%9D%90%88%F0%9D%90%82-%F0%9D%90%80%F0%9D%90%83%F0%9D%90%95%F0%9D%90%88%F0%9D%90%92%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%98/",
+     "quote": "the expanded number coding scheme from 7:00 a.m. to 10:00 a.m. and 5:00 p.m. to 8:00 p.m. is suspended in the City of Parañaque",
+     "via": "search engine"
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin",
+     "date": "2023-07-23",
+     "url": "https://mb.com.ph/2023/7/23/paranaque-lgu-suspends-number-coding-scheme-on-sona-day",
+     "quote": "is suspending the expanded number coding in the city on the day of the president"
+    }
+   ]
+  },
+  {
+   "id": "pasay",
+   "name": "Pasay",
+   "status": "mmda",
+   "confidence": "medium",
+   "checked": "2026-12-24",
+   "law": "City Ordinance No. 6248, Series of 2023",
+   "text": {
+    "en": "Same hours as the MMDA. The MMDA said in 2026 that NAIA Road has coding. The city said in 2024 that Domestic Road, Ninoy Aquino Avenue, Sales Road and parts of Airport Road and Buendia don't. To be safe, treat them as covered.",
+    "fil": "Kapareho ng oras ng MMDA. Sabi ng MMDA noong 2026, may coding sa NAIA Road. Sabi naman ng lungsod noong 2024, wala sa Domestic Road, Ninoy Aquino Avenue, Sales Road at ilang bahagi ng Airport Road at Buendia. Para sigurado, ituring mong may coding doon."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "publisher": "Pasay City",
+     "date": "2026-05-25",
+     "url": "https://pasay.gov.ph/pio-advisory/expanded-number-coding-scheme-suspendido/",
+     "quote": "Awtomatikong suspendido ang number coding tuwing regular at special non-working holidays."
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2026-02-10",
+     "url": "https://x.com/MMDA/status/2021033295690203334",
+     "quote": "All national roads ay may number coding, kasama rito ang airport-vicinity roads tulad ng MIA Road na ngayon ay NAIA Road (sa ibaba)."
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin, on the city traffic office",
+     "date": "2024-07-23",
+     "url": "https://mb.com.ph/2024/7/22/article-2547",
+     "quote": "the number coding scheme in Pasay does not apply to certain roads which includes the Domestic Road, Ninoy Aquino Avenue, MIA Road, Sales Road, sections of Airport Road, and part of Buendia Avenue"
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin",
+     "date": "2024-03-14",
+     "url": "https://mb.com.ph/2024/3/14/article-2010",
+     "quote": "City Ordinance No. 6248, S2023 adopting the Metro Manila Traffic Code (MMTC)"
+    }
+   ]
+  },
+  {
+   "id": "pasig",
+   "name": "Pasig",
+   "status": "mmda",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 15, Series of 2023",
+   "text": {
+    "en": "Same hours as the MMDA, on national and city roads.",
+    "fil": "Kapareho ng oras ng MMDA, sa national at city road."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "Pasig City",
+     "date": "2023-03-13",
+     "url": "https://assets.pasigcity.gov.ph/storage/city_ordinance/2023/03/13/64dddd23f2d5b1692261667Ord.%20No.%2015-2023.pdf",
+     "quote": "The City Government of Pasig hereby adopts the Metro Manila Traffic Code of 2023."
+    },
+    {
+     "type": "official",
+     "publisher": "Pasig City",
+     "date": "2026-08-20",
+     "url": "https://pasigcity.gov.ph/news-and-releases/mmda-advisory-suspension-of-expanded-number-coding-scheme-on-august-21-2026-663",
+     "quote": "Suspendido ang pagpapatupad ng expanded number coding scheme bukas, August 21, 2026"
+    }
+   ]
+  },
+  {
+   "id": "pateros",
+   "name": "Pateros",
+   "status": "unknown",
+   "confidence": "low",
+   "checked": "2026-12-24",
+   "law": null,
+   "text": {
+    "en": "Not confirmed. A 2019 report says Pateros had no coding. In March 2024 the mayor said that if the MMDA says there is coding, every city will have it. To be safe, follow the MMDA hours.",
+    "fil": "Hindi kumpirmado. Ayon sa isang ulat noong 2019, walang coding sa Pateros. Noong Marso 2024, sinabi ng mayor na kung sinabi ng MMDA na may coding, may coding ang lahat. Para sigurado, sundin ang oras ng MMDA."
+   },
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin, quoting the mayor",
+     "date": "2024-03-15",
+     "url": "https://mb.com.ph/2024/3/15/pateros-to-no-longer-file-appeal-to-reverse-sc-decision-barring-lg-us-from-issuing-ov-rs",
+     "quote": "Pag sinabi ng MMDA na may color coding, may color coding lahat."
+    },
+    {
+     "type": "news",
+     "publisher": "Philippine Daily Inquirer, citing the MMDA",
+     "date": "2019-07-03",
+     "url": "https://newsinfo.inquirer.net/1137079/pasigs-axing-of-odd-even-policy-hailed",
+     "quote": "All other Metro cities, except Navotas, Pateros, Marikina, Taguig and Muntinlupa, were implementing the MMDA’s number-coding scheme."
+    }
+   ]
+  },
+  {
+   "id": "quezon",
+   "name": "Quezon City",
+   "status": "mmda",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. SP-3172, S-2023, Section 12",
+   "text": {
+    "en": "Same hours as the MMDA, on any road or highway in the city.",
+    "fil": "Kapareho ng oras ng MMDA, sa kahit anong kalsada sa lungsod."
+   },
+   "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras have been back since October 2026.",
+    "fil": "Ibinalik ng lungsod ang mga camera nito noong Oktubre 2026.",
+    "source": {
+     "type": "news",
+     "publisher": "The Philippine Star",
+     "date": "2026-10-06",
+     "url": "https://www.philstar.com/nation/2026/10/06/2561208/paraaque-also-defers-ncap",
+     "quote": "The local governments of Manila, Muntinlupa, Quezon City and San Juan restored NCAP"
+    }
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "Quezon City Council (PDF, 11 MB)",
+     "date": "2023-03-13",
+     "url": "https://quezoncity.gov.ph/wp-content/uploads/2023/09/SP-3172-S-2023.pdf",
+     "quote": "The operation on any road or highway shall be prohibited from 7:00 AM to 10:00 AM and 5:00 PM to 8:00 PM for the following motor vehicles"
+    }
+   ]
+  },
+  {
+   "id": "san-juan",
+   "name": "San Juan",
+   "status": "mmda",
+   "confidence": "medium",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 10, Series of 2003, and City Ordinance No. 9, Series of 2023",
+   "text": {
+    "en": "Same hours as the MMDA, because the city adopted the Metro Manila Traffic Code in 2023. Its older ordinance, from 2003, said 7 AM to 7 PM. In October 2026 it posted a table of fines that starts with number coding, P500.",
+    "fil": "Kapareho ng oras ng MMDA, dahil in-adopt ng lungsod ang Metro Manila Traffic Code noong 2023. 7 AM hanggang 7 PM ang nasa luma nitong ordinansa noong 2003. Noong Oktubre 2026, nag-post ito ng listahan ng multa na nagsisimula sa number coding, P500."
+   },
+   "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras started on October 5, 2026 on all major roads of the city.",
+    "fil": "Nagsimula ang mga camera ng lungsod noong Oktubre 5, 2026 sa lahat ng pangunahing kalsada nito.",
+    "source": {
+     "type": "news",
+     "publisher": "GMA News",
+     "date": "2026-10-05",
+     "url": "https://www.gmanetwork.com/news/topstories/metro/1004746/ncap-implementation-starts-in-parts-of-metro-manila-today-october-5-2026/story/",
+     "quote": "All major roads in San Juan City are covered by NCAP"
+    }
+   },
+   "sources": [
+    {
+     "type": "official",
+     "publisher": "City of San Juan, table of fines",
+     "date": "2026-10-08",
+     "url": "https://www.sanjuancity.gov.ph/Makabagong_SJ_Selected_Announcement/2468/metro-manila-traffic-code-of-2023",
+     "quote": "Ito ang sinusunod ng MMDA at lahat ng LGUs na nagpapatupad ng NCAP."
+    },
+    {
+     "type": "law",
+     "publisher": "City of San Juan, first page",
+     "date": "2023",
+     "url": "https://www.sanjuancity.gov.ph/SP_public/LegitasWebStorage/CityOrdinances/C.O.%20009-2023/CO%209%20-%202023.pdf",
+     "quote": "AN ORDINANCE ADOPTING THE JOINT METRO MANILA TRAFFIC CIRCULAR NO. 1, SERIES OF 2023"
+    },
+    {
+     "type": "law",
+     "publisher": "Municipality of San Juan, first page",
+     "date": "2003",
+     "url": "https://www.sanjuancity.gov.ph/SP_public/LegitasWebStorage/CityOrdinances/M.O.%20010-2003/CO%2010%20-%202003.pdf",
+     "quote": "shall be prohibited to operate in the Municipality of San Juan during the corresponding days of the week herein indicated, from 7:00 a.m. to 7:00 p.m."
+    }
+   ]
+  },
+  {
+   "id": "taguig",
+   "name": "Taguig",
+   "status": "none",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 24, Series of 2023",
+   "text": {
+    "en": "No number coding on city roads, including BGC and the 10 EMBO barangays. It's written in the city's ordinance. C5 and C6 still have MMDA coding. The MMDA also said in February 2026 that all national roads have coding, so be careful on East Service Road and M.L. Quezon Avenue, which it named in 2018.",
+    "fil": "Walang number coding sa mga kalsada ng lungsod, pati sa BGC at sa 10 EMBO barangay. Nakasulat ito sa ordinansa. May coding pa rin ang MMDA sa C5 at C6. Sabi rin ng MMDA noong Pebrero 2026, may coding sa lahat ng national road, kaya mag-ingat sa East Service Road at M.L. Quezon Avenue, na binanggit nito noong 2018."
+   },
+   "mainRoads": [
+    "C5",
+    "C6"
+   ],
+   "ncap": {
+    "status": "none-found"
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "Taguig City Council, fines table, row for Section 12 (Number Coding Scheme)",
+     "date": "2023-03-07",
+     "url": "https://sp.taguig.gov.ph/pdf/codified/tmc/Ord.24-2023.pdf",
+     "quote": "Not applicable in Taguig City"
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2025-09-09",
+     "url": "https://x.com/MMDA/status/1965308874564796708",
+     "quote": "Wala pong number coding sa Taguig city maliban sa C5 and C6."
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2026-02-10",
+     "url": "https://x.com/MMDA/status/2021033295690203334",
+     "quote": "All national roads ay may number coding"
+    },
+    {
+     "type": "news",
+     "publisher": "Manila Bulletin, on a city advisory",
+     "date": "2023-11-19",
+     "url": "https://mb.com.ph/2023/11/18/taguig-s-new-barangays-covered-by-no-number-coding-policy",
+     "quote": "the 10 new barangays under its jurisdiction are covered by all road traffic regulations including the no-number coding policy"
+    },
+    {
+     "type": "official",
+     "publisher": "MMDA on X",
+     "date": "2018-07-05",
+     "url": "https://x.com/mmda/status/1014717286391746560",
+     "quote": "Wala pong coding sa Taguig Maliban lang po sa C5,East service Road, and M.L. Quezon."
+    }
+   ]
+  },
+  {
+   "id": "valenzuela",
+   "name": "Valenzuela",
+   "status": "mmda",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 1083, Series of 2023",
+   "text": {
+    "en": "Same hours as the MMDA. The city says it applies the rule on its main roads.",
+    "fil": "Kapareho ng oras ng MMDA. Ayon sa lungsod, ipinatutupad ito sa mga pangunahing kalsada."
+   },
+   "ncap": {
+    "status": "paused",
+    "since": "2026-10-05",
+    "en": "City cameras are suspended until further notice because of road work.",
+    "fil": "Suspendido muna ang mga camera ng lungsod dahil sa mga ginagawang kalsada.",
+    "source": {
+     "type": "news",
+     "publisher": "The Philippine Star",
+     "date": "2026-10-05",
+     "url": "https://www.philstar.com/nation/2026/10/05/2561029/valenzuela-postpones-ncap-amid-road-works",
+     "quote": "He said the NCAP suspension would remain in effect until further notice."
+    }
+   },
+   "sources": [
+    {
+     "type": "law",
+     "publisher": "Valenzuela City Council (PDF, 24 MB)",
+     "date": "2023-02-27",
+     "url": "https://sanggunian.valenzuela.gov.ph/wp-content/uploads/2026/08/O-1083-2023.pdf",
+     "quote": "the operation on any road or highway shall be prohibited from 7:00 AM to 10:00 AM and 5:00 PM to 8:00 PM"
+    },
+    {
+     "type": "official",
+     "publisher": "Valenzuela City on X",
+     "date": "2026-05-06",
+     "url": "https://x.com/valenzuelacity/status/2052031748134113675",
+     "quote": "Narito ang gabay para sa Expanded Number Coding Scheme na ipinatutupad sa mga pangunahing lansangan ng Valenzuela City."
+    }
+   ]
+  },
+  {
+   "id": "baguio",
+   "name": "Baguio",
+   "status": "own",
+   "confidence": "high",
+   "checked": "2026-12-24",
+   "law": "Ordinance No. 1, Series of 2003, as amended",
+   "text": {
+    "en": "Outside Metro Manila, with its own rule: 7 AM to 7 PM inside the coding zone in the city center, no window hours. The roads along the edge of the zone are not covered. It stays on during holidays, and tourists are not exempt.",
+    "fil": "Nasa labas ito ng Metro Manila at may sariling patakaran: 7 AM hanggang 7 PM sa loob ng coding zone sa sentro ng lungsod, walang window hours. Hindi sakop ang mga kalsada sa gilid ng zone. Tuloy kahit holiday, at hindi exempted ang turista."
+   },
+   "rules": [
+    {
+     "from": "2026-01-01",
+     "to": null,
+     "days": {
+      "mon": [
+       1,
+       2
+      ],
+      "tue": [
+       3,
+       4
+      ],
+      "wed": [
+       5,
+       6
+      ],
+      "thu": [
+       7,
+       8
+      ],
+      "fri": [
+       9,
+       0
+      ]
+     },
+     "hours": [
+      [
+       "07:00",
+       "19:00"
+      ]
+     ],
+     "holidays": "applies",
+     "fine": null
+    }
+   ],
+   "ncap": {
+    "status": "not-checked"
+   },
+   "sources": [
+    {
+     "type": "official",
+     "publisher": "City of Baguio",
+     "date": "2026-12-24",
+     "url": "https://visita.baguio.gov.ph/",
+     "quote": "Weekdays 7AM–7PM, by last plate digit. Tourists are NOT exempt, and it applies on holidays too."
+    },
+    {
+     "type": "official",
+     "publisher": "City of Baguio, on Ordinance No. 001-2003",
+     "date": "2026-12-22",
+     "url": "https://main.baguio.gov.ph/media/announcements/gEjYkzbm/no-holiday-for-number-coding",
+     "quote": "Number Coding is from 7AM to 7 PM, covering major roads of the central business district.",
+     "via": "browser"
+    },
+    {
+     "type": "news",
+     "publisher": "GMA News, quoting the city",
+     "date": "2024-06-11",
+     "url": "https://www.gmanetwork.com/news/topstories/regions/909778/baguio-city-to-implement-number-coding-scheme-of-june-12-17-holidays/story/",
+     "quote": "The roads comprising the perimeter line shall be considered as outside the number coding zone."
+    },
+    {
+     "type": "news",
+     "publisher": "BusinessWorld",
+     "date": "2026-04-28",
+     "url": "https://www.bworldonline.com/the-nation/2026/04/28/746258/number-coding-back-for-private-cars-in-baguio/",
+     "quote": "Number coding for private vehicles resumed in Baguio City on Monday"
+    }
+   ]
+  }
+ ],
+ "holidayYears": [
+  2026,
+  2027
+ ],
+ "holidays": [
+  {
+   "date": "2026-01-01",
+   "name": "New Year's Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-02-17",
+   "name": "Chinese New Year",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-03-20",
+   "name": "Eid'l Fitr",
+   "proclamation": "1189",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/03mar/20260312-PROC-1189-FRM_.pdf"
+  },
+  {
+   "date": "2026-04-02",
+   "name": "Maundy Thursday",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-04-03",
+   "name": "Good Friday",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-04-04",
+   "name": "Black Saturday",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-04-09",
+   "name": "Araw ng Kagitingan",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-05-01",
+   "name": "Labor Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-05-27",
+   "name": "Eid'l Adha",
+   "proclamation": "1264",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/05may/20260521-PROC-1264-FRM.pdf"
+  },
+  {
+   "date": "2026-06-12",
+   "name": "Independence Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-08-21",
+   "name": "Ninoy Aquino Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-08-31",
+   "name": "National Heroes Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-11-01",
+   "name": "All Saints' Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-11-02",
+   "name": "All Souls' Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-11-30",
+   "name": "Bonifacio Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Feast of the Immaculate Conception of Mary",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-12-24",
+   "name": "Christmas Eve",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Christmas Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Rizal Day",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Last Day of the Year",
+   "proclamation": "1006",
+   "source": "https://www.officialgazette.gov.ph/downloads/2025/09sep/20250903-PROC-1006-FRM.pdf"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year's Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-02-06",
+   "name": "Chinese New Year",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-03-25",
+   "name": "Maundy Thursday",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-03-26",
+   "name": "Good Friday",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-03-27",
+   "name": "Black Saturday",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-04-09",
+   "name": "Araw ng Kagitingan",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-05-01",
+   "name": "Labor Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-06-12",
+   "name": "Independence Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-08-21",
+   "name": "Ninoy Aquino Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-08-30",
+   "name": "National Heroes Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-11-01",
+   "name": "All Saints' Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-11-02",
+   "name": "All Souls' Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-11-30",
+   "name": "Bonifacio Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-12-08",
+   "name": "Feast of the Immaculate Conception of Mary",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-12-24",
+   "name": "Christmas Eve",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-12-25",
+   "name": "Christmas Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-12-30",
+   "name": "Rizal Day",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  },
+  {
+   "date": "2027-12-31",
+   "name": "Last Day of the Year",
+   "proclamation": "1427",
+   "source": "https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf"
+  }
+ ],
+ "holidaysMissing": {
+  "2027": [
+   "Eid'l Fitr",
+   "Eid'l Adha"
+  ]
+ },
+ "suspensionsChecked": "2026-12-24",
+ "suspensions": [
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-01-02T00:00",
+   "to": "2026-01-02T23:59",
+   "name": "New Year break",
+   "source": {
+    "publisher": "The Philippine Star",
+    "url": "https://www.philstar.com/nation/2025/12/23/2496145/number-coding-lifted-8-days",
+    "quote": "The number coding scheme will be suspended from Dec. 23 to 25 and from Dec. 29 to Jan. 2, 2026."
+   }
+  },
+  {
+   "places": [
+    "makati"
+   ],
+   "from": "2026-04-01T00:00",
+   "to": "2026-04-01T23:59",
+   "name": "Holy Wednesday",
+   "source": {
+    "publisher": "Makati Traffic on X",
+    "url": "https://x.com/MakatiTraffic/status/2038994797244117417",
+    "quote": "The Number Coding Scheme in Makati is suspended on April 1, 2026 (Holy Wednesday)"
+   }
+  },
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-04-01T12:00",
+   "to": "2026-04-01T23:59",
+   "name": "Holy Wednesday",
+   "source": {
+    "publisher": "GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/metro/981552/mmda-suspends-number-coding-scheme-from-april-1-to-april-3/story",
+    "quote": "will be suspended from 12 noon of Holy Wednesday, April 1 until Good Friday, April 3"
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-04-08T00:00",
+   "to": "2026-04-24T23:59",
+   "name": "Fuel crisis",
+   "source": {
+    "publisher": "Daily Tribune",
+    "url": "https://tribune.net.ph/2026/04/07/baguio-suspends-number-coding-amid-fuel-driven-transport-shortage",
+    "quote": "the temporary suspension of the city’s number coding scheme from 8 April to 24 April 2026"
+   }
+  },
+  {
+   "places": [
+    "manila"
+   ],
+   "from": "2026-06-24T00:00",
+   "to": "2026-06-24T23:59",
+   "name": "Manila Day",
+   "note": "The Manila Bulletin reported an MMDA suspension on this day without saying where it applied.",
+   "source": {
+    "publisher": "DZRH",
+    "url": "https://www.dzrh.com.ph/post/manila-govt-suspends-number-coding-scheme-for-manila-day-2026",
+    "quote": "The expanded number coding scheme in Manila is suspended on Wednesday, June 24"
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-07-09T14:33",
+   "to": "2026-07-09T23:59",
+   "name": "Earthquake",
+   "note": "The notice gives no hour. The earthquake was at 2:33 PM, so coding was lifted some time after that.",
+   "source": {
+    "publisher": "City of Baguio",
+    "url": "https://main.baguio.gov.ph/media/announcements/BM1Z3RG6/coding-lifted",
+    "quote": "Mayor Benjamin Magalong lifts the Number Coding Scheme today, July 9, 2026",
+    "via": "browser"
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-07-10T12:00",
+   "to": "2026-07-10T23:59",
+   "name": "Typhoon Inday",
+   "note": "The notice gives no hour for coding. Classes were suspended from noon, so this starts at noon.",
+   "source": {
+    "publisher": "City of Baguio",
+    "url": "https://main.baguio.gov.ph/media/announcements/5E89nZMx/class-suspension",
+    "quote": "Number Coding is likewise lifted.",
+    "via": "browser"
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-08-04T00:00",
+   "to": "2026-08-04T23:59",
+   "name": "Tropical Depression Luis",
+   "source": {
+    "publisher": "Manila Bulletin",
+    "url": "https://mb.com.ph/2026/08/03/classes-number-coding-cancelled-in-baguio-on-aug-4-due-to-luis",
+    "quote": "cancelling classes, including the number coding scheme"
+   }
+  },
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-08-05T17:00",
+   "to": "2026-08-05T20:00",
+   "name": "Tropical Storm Maymay",
+   "source": {
+    "publisher": "The Manila Times",
+    "url": "https://www.manilatimes.net/2026/08/05/news/mmda-suspends-number-coding-due-to-bad-weather/2398750",
+    "quote": "announced the suspension of the number coding scheme on Wednesday afternoon from 5 p.m. to 8 p.m. due to inclement weather"
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-08-06T00:00",
+   "to": "2026-08-06T23:59",
+   "name": "Tropical Storm Maymay",
+   "source": {
+    "publisher": "Manila Bulletin",
+    "url": "https://mb.com.ph/2026/08/05/classes-suspended-in-baguio-benguet-due-to-maymay",
+    "quote": "The number coding ordinance was also suspended"
+   }
+  },
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-08-06T00:00",
+   "to": "2026-08-06T23:59",
+   "name": "Tropical Storm Maymay",
+   "source": {
+    "publisher": "GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/metro/997538/number-coding-suspended-thursday-maymay/story/",
+    "quote": "Suspended ang pagpapatupad ng Expanded Number Coding Scheme ngayong araw, Agosto 6, Huwebes"
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-08-07T13:00",
+   "to": "2026-08-07T23:59",
+   "name": "Habagat rains",
+   "source": {
+    "publisher": "Daily Tribune",
+    "url": "https://tribune.net.ph/2026/08/07/baguio-suspends-college-classes-government-work-friday-afternoon",
+    "quote": "The city's regular number coding scheme has also been lifted for the remainder of the day."
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-08-10T00:00",
+   "to": "2026-08-10T23:59",
+   "name": "Habagat rains",
+   "source": {
+    "publisher": "Daily Tribune",
+    "url": "https://tribune.net.ph/2026/08/09/baguio-suspends-face-to-face-classes-on-10-august",
+    "quote": "The Number Coding Scheme is likewise suspended on the same date."
+   }
+  },
+  {
+   "places": [
+    "makati"
+   ],
+   "from": "2026-08-10T00:00",
+   "to": "2026-08-10T23:59",
+   "name": "Habagat rains",
+   "source": {
+    "publisher": "Makati Traffic on X",
+    "url": "https://x.com/MakatiTraffic/status/2086573630423744687",
+    "quote": "the number coding scheme in Makati is suspended today, August 10, 2026"
+   }
+  },
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-08-10T00:00",
+   "to": "2026-08-10T23:59",
+   "name": "Habagat rains",
+   "source": {
+    "publisher": "DZRH",
+    "url": "https://www.dzrh.com.ph/post/mmda-suspends-number-coding-on-aug-10-due-to-heavy-rains",
+    "quote": "suspended the implementation of the expanded number coding scheme on Monday, August 10"
+   }
+  },
+  {
+   "places": [
+    "makati"
+   ],
+   "from": "2026-08-12T17:50",
+   "to": "2026-08-12T23:59",
+   "name": "Habagat rains",
+   "note": "The notice gives no hour. It was posted at 5:50 PM.",
+   "source": {
+    "publisher": "My Makati on Facebook",
+    "url": "https://www.facebook.com/MyMakatiVerified/posts/1504330595063386/",
+    "quote": "the number coding scheme in Makati is suspended today, August 12, 2026",
+    "via": "browser"
+   }
+  },
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-08-13T17:00",
+   "to": "2026-08-13T20:00",
+   "name": "Habagat rains",
+   "source": {
+    "publisher": "GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/metro/998433/mmda-number-coding-scheme-suspended-afternoon-of-aug-13-2026-amid-habagat/story/",
+    "quote": "is suspended on Thursday afternoon, August 13"
+   }
+  },
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-08-14T10:30",
+   "to": "2026-08-14T23:59",
+   "name": "Habagat rains",
+   "source": {
+    "publisher": "DZRH",
+    "url": "https://www.dzrh.com.ph/post/mmda-suspends-number-coding-scheme-amid-heavy-rains",
+    "quote": "suspended the implementation of the Expanded Number Coding Scheme starting at 10:30 a.m. Friday"
+   }
+  },
+  {
+   "places": [
+    "makati"
+   ],
+   "from": "2026-08-14T12:05",
+   "to": "2026-08-14T23:59",
+   "name": "Habagat rains",
+   "note": "The notice gives no hour. It was posted at 12:05 PM.",
+   "source": {
+    "publisher": "Makati Traffic on X",
+    "url": "https://x.com/MakatiTraffic/status/2088114748391047418",
+    "quote": "the number coding scheme in Makati is suspended today, August 14, 2026"
+   }
+  },
+  {
+   "places": [
+    "quezon"
+   ],
+   "from": "2026-08-19T00:00",
+   "to": "2026-08-19T23:59",
+   "name": "Quezon City Day",
+   "source": {
+    "publisher": "The Manila Times",
+    "url": "https://www.manilatimes.net/2026/08/19/news/number-coding-in-effect-except-quezon-city-mmda/2408102",
+    "quote": "Number coding remains in effect across Metro Manila on Wednesday except in Quezon City"
+   }
+  },
+  {
+   "places": [
+    "baguio"
+   ],
+   "from": "2026-09-03T12:00",
+   "to": "2026-09-03T23:59",
+   "name": "Habagat rains",
+   "note": "Lifted together with government work, from noon.",
+   "source": {
+    "publisher": "GMA News",
+    "url": "https://www.gmanetwork.com/news/topstories/regions/1000979/baguio-suspends-gov-t-work-lifts-number-coding-on-sep-3-3026-amid-habagat/story/",
+    "quote": "The Baguio City number coding scheme was also suspended for Thursday."
+   }
+  },
+  {
+   "places": [
+    "makati"
+   ],
+   "from": "2026-11-16T00:00",
+   "to": "2026-11-18T23:59",
+   "name": "ASEAN Summit",
+   "source": {
+    "publisher": "City of Makati. The dates are in the picture",
+    "url": "https://www.makati.gov.ph/content/events/143559",
+    "quote": "Traffic Advisory: Number Coding Scheme (49th ASEAN Summit)",
+    "via": "browser"
+   }
+  },
+  {
+   "places": [
+    "mmda"
+   ],
+   "from": "2026-11-16T00:00",
+   "to": "2026-11-18T23:59",
+   "name": "ASEAN Summit",
+   "source": {
+    "publisher": "Philippine News Agency",
+    "url": "https://www.pna.gov.ph/article/mmda-2-edsa-lanes-closed-for-asean-delegates-dry-runs-set",
+    "quote": "Number coding will be suspended from Nov. 16 to 18"
+   }
+  }
+ ],
+ "exemptions": {
+  "about": "Who is exempt on MMDA roads and in cities that use the Metro Manila Traffic Code. Makati, Mandaluyong and Baguio have their own lists.",
+  "exempt": [
+   {
+    "en": "Public transport, including tricycles and app-based cars (TNVS)",
+    "fil": "Pampublikong sasakyan, kasama ang tricycle at TNVS",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+      "date": "2023-02-01",
+      "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+      "quote": "a) Public Utility Vehicles (Including Tricycles); b) Transportation Network Vehicles or TNVs"
+     }
+    ]
+   },
+   {
+    "en": "Motorcycles",
+    "fil": "Motorsiklo",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+      "date": "2023-02-01",
+      "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+      "quote": "c) Motorcycles"
+     }
+    ]
+   },
+   {
+    "en": "Ambulances, fire trucks, garbage trucks and fuel trucks",
+    "fil": "Ambulansiya, trak ng bumbero, trak ng basura at trak ng gasolina",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+      "date": "2023-02-01",
+      "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+      "quote": "d) Garbage Trucks; e) Fuel Trucks; f) Ambulances; g) Fire Trucks"
+     }
+    ]
+   },
+   {
+    "en": "Marked government and media vehicles",
+    "fil": "Sasakyan ng gobyerno at media na may marka",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+      "date": "2023-02-01",
+      "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+      "quote": "Registered and marked Government Vehicles; i) Marked Media Vehicles"
+     }
+    ]
+   },
+   {
+    "en": "Vehicles carrying essential or perishable goods",
+    "fil": "Sasakyang may dalang pangunahing bilihin o mga produktong madaling mabulok",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Metro Manila Traffic Code of 2023, Section 12, UP Law Center copy (PDF, 119 MB)",
+      "date": "2023-02-01",
+      "url": "https://naro.law.upd.edu.ph/storage/01JN5638QBVRSKKSECPRRSXDRE.pdf",
+      "quote": "motor vehicles carrying essential or perishable goods"
+     }
+    ]
+   },
+   {
+    "en": "Electric cars, plug-in hybrids and full hybrids, in every city, until 2030",
+    "fil": "Electric car, plug-in hybrid at full hybrid, sa lahat ng lungsod, hanggang 2030",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Republic Act No. 11697, Section 25, Lawphil copy",
+      "date": "2022-04-15",
+      "url": "https://lawphil.net/statutes/repacts/ra2022/ra_11697_2022.html",
+      "quote": "Exemption from the mandatory unified vehicular volume reduction program, number-coding scheme, or other similar schemes implemented by the Metropolitan Manila Development Authority, other similar agencies, and LGUs"
+     }
+    ]
+   }
+  ],
+  "notExempt": [
+   {
+    "en": "Mild hybrids, which can't run on electricity alone, even if the car is sold as a hybrid. The Department of Energy left them out.",
+    "fil": "Mild hybrid, na hindi kayang tumakbo sa kuryente lang, kahit hybrid ang tawag sa kotse. Hindi ito isinama ng Department of Energy.",
+    "sources": [
+     {
+      "type": "news",
+      "publisher": "DZRH",
+      "date": "2025-09-03",
+      "url": "https://www.dzrh.com.ph/post/lcsp-hits-doe-over-mild-hybrid-car-exclusion-from-coding-exemption-rules",
+      "quote": "Mild hybrids, which cannot run on electric power alone and only assist the internal combustion engine, were excluded."
+     },
+     {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2023-09-04",
+      "url": "https://mb.com.ph/2023/9/4/hybrid-vs-mild-hybrid-which-one-is-actually-exempted-from-coding",
+      "quote": "The list does not include any mild hybrid electric vehicles (MHEVs)."
+     }
+    ]
+   },
+   {
+    "en": "Senior citizens and people with disabilities. The MMDA ended this exemption in 2022. Some cities still have it on their own roads.",
+    "fil": "Senior citizen at PWD. Inalis ito ng MMDA noong 2022. Mayroon pa nito ang ilang lungsod sa sarili nilang mga kalsada.",
+    "sources": [
+     {
+      "type": "news",
+      "publisher": "The Manila Times",
+      "date": "2022-09-01",
+      "url": "https://www.manilatimes.net/2022/09/01/news/mmda-lifts-exemptions-on-senior-citizens-pwds-in-number-coding-traffic-scheme/1856840",
+      "quote": "senior citizens and persons with disabilities are no longer exempted"
+     }
+    ]
+   },
+   {
+    "en": "Doctors: ask the MMDA first, at 136. In 2024 it said a valid PRC license was enough, and in 2025 doctors were still on its list. But its list of November 2026 doesn't name them, and neither does the Traffic Code.",
+    "fil": "Doktor: magtanong muna sa MMDA, sa 136. Sinabi nito noong 2024 na sapat na ang valid na lisensya mula sa PRC, at nasa listahan pa nito ang mga doktor noong 2025. Pero wala sila sa listahan nito noong Nobyembre 2026, pati sa Traffic Code.",
+    "sources": [
+     {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2024-04-03",
+      "url": "https://x.com/MMDA/status/1775467946300846574",
+      "quote": "Medical Doctors and Physicians with valid and updated PRC License. ay exempted po sa MMDA number coding"
+     },
+     {
+      "type": "official",
+      "publisher": "MMDA on X",
+      "date": "2025-02-19",
+      "url": "https://x.com/MMDA/status/1892018439927001171",
+      "quote": "Ito lang po ang exempted sa coding: Medical Doctors, PUV, tricycles, TNVS, Motorcycles"
+     },
+     {
+      "type": "news",
+      "publisher": "DZRH, with the MMDA list",
+      "date": "2026-11-03",
+      "url": "https://www.dzrh.com.ph/post/mmda-resumes-number-coding-scheme-in-metro-manila",
+      "quote": "The MMDA said the scheme exempts public utility vehicles, transport network vehicle services, motorcycles, garbage trucks, marked government vehicles, petroleum trucks, marked media vehicles, fire trucks, ambulances, and vehicles carrying perishable or essential goods."
+     }
+    ]
+   }
+  ],
+  "cities": [
+   {
+    "place": "baguio",
+    "en": "Baguio: cars carrying a senior citizen who lives there or in one of five nearby towns, to or from a clinic, a hospital or work, from 9 AM to 3 PM",
+    "fil": "Baguio: kotseng may sakay na senior citizen na nakatira roon o sa isa sa limang karatig-bayan, papunta o galing sa klinika, ospital o trabaho, mula 9 AM hanggang 3 PM",
+    "sources": [
+     {
+      "type": "news",
+      "publisher": "Zigzag Weekly, on Ordinance 94",
+      "date": "2026-03-01",
+      "url": "https://www.zigzagweekly.net/blistt-seniors-exemption-from-coding-at-9-am-to-3-pm-for-medical-work-purposes-in-effect/",
+      "quote": "private motor vehicles transporting senior citizen/s who are resident/s of BLISTT"
+     }
+    ]
+   },
+   {
+    "place": "makati",
+    "en": "Makati: doctors on the way to an emergency. Also seniors with its Blu Card, the city said in 2022, but its list of October 2026 doesn't mention them.",
+    "fil": "Makati: doktor na papunta sa emergency. Pati senior na may Blu Card nito, ayon sa lungsod noong 2022, pero wala sila sa listahan nito noong Oktubre 2026.",
+    "sources": [
+     {
+      "type": "news",
+      "publisher": "Manila Bulletin",
+      "date": "2026-10-29",
+      "url": "https://mb.com.ph/2026/10/29/makati-warns-vs-coding-scheme-misinformation",
+      "quote": "vehicles used by doctors or medical practitioners responding to emergencies"
+     },
+     {
+      "type": "official",
+      "publisher": "Makati Traffic on X",
+      "date": "2022-05-31",
+      "url": "https://x.com/MakatiTraffic/status/1531572963040198657",
+      "quote": "Only Senior Citizen Blu card holder are exempted in number coding in Makati City."
+     }
+    ]
+   },
+   {
+    "place": "mandaluyong",
+    "en": "Mandaluyong: cars carrying a senior citizen or a person with a disability, but we couldn't confirm that this ordinance still applies",
+    "fil": "Mandaluyong: kotseng may sakay na senior citizen o PWD, pero hindi namin nakumpirma kung umiiral pa ang ordinansang ito",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Mandaluyong, Ordinance 892, Section 168",
+      "date": "2022",
+      "url": "https://mandaluyongcitycouncil.com/storage/legislative/attachments/OrdinanceNo_892_S-2022_English.pdf",
+      "quote": "Vehicles either driven by a Senior Citizen or PWDs or is a passenger"
+     }
+    ]
+   },
+   {
+    "place": "paranaque",
+    "en": "Parañaque: senior citizens who live there. A 2016 ordinance also covers people with disabilities who live there, but we couldn't confirm that this part still applies.",
+    "fil": "Parañaque: senior citizen na nakatira roon. Kasama rin sa ordinansa noong 2016 ang PWD na nakatira roon, pero hindi namin nakumpirma kung umiiral pa ang bahaging ito.",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Parañaque City, Ordinance 16-09",
+      "date": "2016",
+      "url": "https://paranaquecity.gov.ph/approved-ordinance/",
+      "quote": "ON ALL ROADS IN THIS CITY TO THE RESIDENT SENIOR CITIZENS AND PERSONS WITH DISABILITY (PWD)",
+      "via": "search engine"
+     },
+     {
+      "type": "news",
+      "publisher": "Manila Bulletin, on Parañaque seniors",
+      "date": "2026-07-19",
+      "url": "https://mb.com.ph/2026/07/19/indigent-seniors-in-paranaque-get-p3k-social-pension",
+      "quote": "exemption from the number coding scheme"
+     }
+    ]
+   },
+   {
+    "place": "pasig",
+    "en": "Pasig: cars carrying a person with a disability who is registered there and shows the ID",
+    "fil": "Pasig: kotseng may sakay na PWD na nakarehistro roon at may ipapakitang ID",
+    "sources": [
+     {
+      "type": "law",
+      "publisher": "Pasig, Ordinance 74, Section 51 (PDF, 21 MB)",
+      "date": "2024",
+      "url": "https://assets.pasigcity.gov.ph/storage/city_ordinance/2024/12/02/67b313486e70b1739789128Ord%2074-2024.pdf",
+      "quote": "Private vehicles carrying Persons with Disabilities, whether as driver or passenger, shall at all times be exempt from the vehicle number coding scheme within the territorial jurisdiction of Pasig City."
+     }
+    ]
+   }
+  ],
+  "sticker": {
+   "en": "No plate yet? Use the last digit on the conduction sticker.",
+   "fil": "Wala pang plaka? Gamitin ang huling numero sa conduction sticker.",
+   "sources": [
+    {
+     "type": "news",
+     "publisher": "Top Gear Philippines, quoting the MMDA",
+     "date": "2024-05-07",
+     "url": "https://www.topgear.com.ph/news/motoring-news/conduction-plate-coding-2024-a5100-20240507",
+     "quote": "It’s the last digit before the letter."
+    }
+   ]
+  }
+ }
+}

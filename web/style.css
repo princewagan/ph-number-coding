@@ -1,0 +1,169 @@
+/* Pink and blue are the MMDA's street colors. The signs are the real Philippine ones: red for no entry, blue for go. */
+@font-face { font-family: Overpass; src: url(fonts/overpass.woff2) format('woff2'); font-weight: 100 900; font-display: swap; ascent-override: 98%; descent-override: 28%; line-gap-override: 0%; }
+@font-face { font-family: Plate; src: url(fonts/barlow-condensed-digits.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --ground: #fff;
+  --ink: #16265c;
+  --soft: #4d5a86;
+  --line: #d9d3e2;
+  --pink: #f7b5cf;
+  --pale: #fdeef5;
+  --city: #f4b4cd;
+  --own: #b3246b;
+  --free: #ebe8f1;
+  --road: #16265c;
+  --red: #c4122f;
+  --blue: #14479e;
+  --link: #14479e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #14111d;
+    --ink: #f1ecf6;
+    --soft: #b9b1cc;
+    --line: #3a3450;
+    --pink: #3d1a35;
+    --pale: #1e1729;
+    --city: #7d3d62;
+    --own: #e04f98;
+    --free: #262236;
+    --road: #cfc6ea;
+    --link: #9fc0ff;
+  }
+}
+
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.5 Overpass, 'Highway Gothic', 'Helvetica Neue', Arial, sans-serif; overflow-x: clip; }
+h1, h2, p, ol, ul, fieldset { margin: 0; padding: 0; }
+h1 { font-size: clamp(34px, 5vw, 52px); font-weight: 850; line-height: 1.05; }
+h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 800; line-height: 1.15; text-wrap: balance; }
+ol, ul { list-style: none; }
+a { color: var(--link); text-underline-offset: 3px; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.small { font-size: 15px; color: var(--soft); }
+:root[lang='fil'] .en, :root[lang='en'] .fil { display: none; }
+
+/* The question on pink, the answer on the color of the road sign. */
+.ask, #answer, .when, section, footer { padding: clamp(24px, 4vw, 56px) max(5vw, 18px); }
+.ask { background: var(--pink); display: grid; gap: 16px; align-content: end; }
+.title { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+#now { min-height: 44px; padding: 0 16px; border: 2px solid currentcolor; border-radius: 8px; background: none; font-weight: 700; }
+#lang { min-height: 44px; padding: 0; border: 0; background: none; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
+
+/* The keypad is the rule: one column per weekday, with the two digits banned on that day.
+   In a grid or with a border, Safari pulls the legend onto the top edge. So it floats in a plain box with a shadow. */
+fieldset { border: 0; box-shadow: inset 0 0 0 3px #16265c; border-radius: 14px; background: #fff; color: #16265c; padding: 15px 13px 13px; max-width: 520px; }
+legend { float: left; width: 100%; padding: 0 4px 6px; font-weight: 700; }
+.keys { clear: both; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px 6px; }
+fieldset b { text-align: center; font-size: 15px; font-weight: 600; padding-top: 3px; }
+fieldset label { position: relative; }
+fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+fieldset span.digit { display: grid; place-items: center; height: 58px; border-radius: 8px; font: 700 50px/1 Plate, 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif; }
+fieldset label:hover .digit { background: #f3eef6; }
+fieldset input:checked + .digit { background: #16265c; color: #fff; }
+fieldset input:focus-visible + .digit { outline: 3px solid #14479e; outline-offset: 2px; }
+.when { background: var(--pink); display: flex; flex-wrap: wrap; align-items: center; align-content: start; gap: 8px 10px; }
+.when label, .when p { width: 100%; }
+.when label { font-weight: 700; }
+.when input { min-height: 44px; padding: 0 10px; border: 2px solid currentcolor; border-radius: 8px; background: transparent; flex: 1 1 200px; max-width: 280px; }
+
+#answer { background: #16265c; color: #fff; display: grid; gap: 14px; align-content: center; justify-items: start; }
+#answer.coded { background: var(--red); }
+#answer.clear { background: var(--blue); }
+#answer a { color: inherit; }
+#answer svg { width: clamp(84px, 14vw, 168px); height: auto; }
+#answer p a { font-weight: 700; }
+#answer strong { font-size: clamp(32px, 4.6vw, 56px); line-height: 1.05; font-weight: 850; text-wrap: balance; }
+#answer p { max-width: 34em; }
+
+/* Each row of the list is also the key to one color of the map. */
+.areas { display: grid; gap: 32px; }
+.areas > div, #areas { display: grid; gap: 16px; align-content: start; }
+.areas > div > p { max-width: 36em; }
+h3 { margin: 12px 0 0; font-size: 21px; font-weight: 800; line-height: 1.2; }
+.area { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 8px 14px; align-items: center; }
+.area > * { grid-column: 2; }
+.area > .swatch { grid-column: 1; }
+.swatch { width: 30px; height: 30px; border-radius: 6px; border: 1.5px solid var(--ink); }
+.area > b { font-size: 18px; }
+.swatch.roads, #key .swatch.roads { height: 7px; border: 0; background: var(--road); }
+.swatch.mmda { background: var(--city); }
+.swatch.own { background: var(--own); }
+.swatch.none { background: var(--free); }
+.swatch.unknown { background: repeating-linear-gradient(135deg, var(--city) 0 4px, var(--free) 4px 9px); }
+.status { justify-self: start; padding: 3px 12px; border-radius: 6px; color: #fff; font-weight: 700; background: var(--blue); }
+.status.coded { background: var(--red); }
+.status.unknown { background: none; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.names { display: flex; flex-wrap: wrap; gap: 8px; }
+.names button { min-height: 44px; padding: 0 14px; border: 1.5px solid var(--line); border-radius: 8px; background: none; }
+.names button:hover, .names button[aria-expanded='true'] { border-color: var(--ink); }
+.names button[aria-expanded='true'] { background: var(--ink); color: var(--ground); }
+.detail { display: grid; gap: 10px; padding: 14px 0 10px; max-width: 40em; scroll-margin-top: 12px; }
+.detail b { font-size: 18px; }
+.detail ul { display: grid; gap: 10px; }
+.detail q { display: block; color: var(--soft); quotes: '\201C' '\201D'; overflow-wrap: anywhere; }
+
+figure { margin: 0; display: grid; gap: 14px; align-content: start; }
+figure h3 { margin: 0 0 8px; }
+#key { display: grid; gap: 6px; }
+#key li { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 10px; align-items: center; }
+#key .swatch { width: 22px; height: 22px; }
+#map { width: 100%; max-width: 480px; display: block; }
+#map text { font: 700 13px Overpass, sans-serif; fill: var(--ink); text-anchor: middle; pointer-events: none; stroke: var(--ground); stroke-width: 4px; stroke-linejoin: round; paint-order: stroke; }
+#map text.road-name { font-weight: 600; font-size: 12px; fill: var(--road); }
+#map .lgu { stroke: var(--ground); stroke-width: 2; cursor: pointer; }
+#map .lgu.open { stroke: var(--ink); stroke-width: 3; }
+#map .road, #map .casing { fill: none; stroke-linejoin: round; stroke-linecap: round; pointer-events: none; }
+#map .road { stroke: var(--road); stroke-width: 3; }
+#map .casing { stroke: var(--ground); stroke-width: 6; }
+#map text.city { pointer-events: auto; cursor: pointer; }
+#map .leader { stroke: var(--ink); stroke-width: 1; pointer-events: none; }
+#map .mmda { fill: var(--city); }
+#map .own { fill: var(--own); }
+#map .none { fill: var(--free); }
+#map .unknown { fill: url(#hatch); }
+
+.off, .ticket { display: grid; gap: 40px; }
+.off { background: var(--pale); }
+.off > div, .ticket > div { display: grid; gap: 16px; align-content: start; }
+.off li { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 4px 12px; padding: 9px 0; border-top: 1px solid var(--line); }
+.off li.year { display: block; border: 0; padding: 12px 0 6px; font-weight: 800; font-size: 20px; }
+.off li.year:first-child { padding-top: 0; }
+.off li b { font-weight: 700; }
+.off li small { grid-column: 2; font-size: 15px; color: var(--soft); }
+#suspensions b { grid-row: span 2; }
+.steps { display: grid; gap: 14px; counter-reset: n; }
+.steps li { counter-increment: n; display: block; position: relative; padding-left: 44px; }
+.steps li::before { content: counter(n); position: absolute; left: 0; top: 1px; width: 30px; height: 30px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; display: grid; place-items: center; }
+#exempt, #not-exempt, #city-exempt { display: grid; gap: 8px; list-style: disc; padding-left: 22px; }
+#exempt small, #not-exempt small, #city-exempt small { display: block; font-size: 15px; }
+
+footer { background: #16265c; color: #fff; display: grid; gap: 12px; }
+footer p { max-width: 46em; }
+footer a { color: #fff; }
+
+@media (min-width: 860px) {
+  header { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto; }
+  #answer { grid-area: 1 / 2 / 3 / 3; }
+  .when { padding-top: 0; }
+  .areas { grid-template-columns: minmax(0, 1fr) minmax(0, 480px); column-gap: 6vw; }
+  figure { position: sticky; top: 24px; }
+  .off, .ticket { grid-template-columns: 1fr 1fr; column-gap: 6vw; }
+}
+/* Next to the map, the colors in the list are explained by its key. Without it beside them they would be a riddle. */
+@media (max-width: 859px) {
+  .area { grid-template-columns: minmax(0, 1fr); }
+  .area > * { grid-column: 1; }
+  .area > .swatch { display: none; }
+}
+@media (max-width: 430px) {
+  .when input { flex-basis: 100%; max-width: none; }
+  .off li { grid-template-columns: 7.6em minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}

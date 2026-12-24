@@ -1,0 +1,18 @@
+# Runs every Monday. It fails, and GitHub sends an email, when a source changed or a place needs rechecking.
+# GitHub stops schedules after 60 days without a commit, so the reminder (45 days) has to come before that.
+name: Recheck the sources
+on:
+  schedule:
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node tools/check-sources.js

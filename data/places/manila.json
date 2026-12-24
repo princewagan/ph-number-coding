@@ -1,0 +1,42 @@
+{
+  "id": "manila",
+  "name": "Manila",
+  "status": "mmda",
+  "confidence": "high",
+  "checked": "2026-12-24",
+  "law": "Ordinance No. 8958 (2023)",
+  "text": {
+    "en": "Same hours as the MMDA. The city adopted the Metro Manila Traffic Code.",
+    "fil": "Kapareho ng oras ng MMDA. In-adopt ng lungsod ang Metro Manila Traffic Code."
+  },
+  "ncap": {
+    "status": "active",
+    "since": "2026-10-05",
+    "en": "City cameras have been back since October 5, 2026, with only warnings at first.",
+    "fil": "Ibinalik ng lungsod ang mga camera nito noong Oktubre 5, 2026. Babala lang muna sa simula.",
+    "source": {
+      "type": "news",
+      "publisher": "GMA News",
+      "date": "2026-10-05",
+      "url": "https://www.gmanetwork.com/news/topstories/metro/1004752/motorists-wary-as-ncap-implementation-starts-in-parts-of-metro-manila/story/",
+      "quote": "In Manila, authorities said the initial rollout on Monday was being conducted as a dry run"
+    }
+  },
+  "sources": [
+    {
+      "type": "law",
+      "publisher": "City Council of Manila",
+      "date": "2023-05-23",
+      "url": "https://citycouncilofmanila.com.ph/wp-content/uploads/2023/05/ORDINANCE-NO.-8958.pdf",
+      "quote": "AN ORDINANCE ADOPTING THE JOINT METRO MANILA TRAFFIC CIRCULAR SERIES OF 2023, THE ESTABLISHMENT OF THE METRO MANILA TRAFFIC CODE OF 2023, EXCEPT SECTION 38 THEREOF"
+    },
+    {
+      "type": "official",
+      "publisher": "City of Manila",
+      "date": "2024-01-15",
+      "url": "https://manila.gov.ph/traffic-advisory-all-motorists-are-reminded-of-the-expanded-number-coding-scheme-by-the-mmda-implemented-in-the-city-of-manila/",
+      "quote": "All motorists are reminded of the Expanded Number Coding Scheme by the MMDA implemented in the City of Manila",
+      "via": "search engine"
+    }
+  ]
+}
