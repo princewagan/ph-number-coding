@@ -35,8 +35,11 @@ async function look({ url, quote, via }) {
   if (response.status === 404 || response.status === 410) return 'gone';
   if (!response.ok) return `by hand: the site answered ${response.status}`;
   if (/pdf/.test(response.headers.get('content-type'))) return 'by hand: PDF';
-  const text = post ? (await response.json()).html : await response.text();
-  return plain(text).includes(plain(quote).trim()) ? 'ok' : 'quote not found';
+  const text = plain(post ? (await response.json()).html : await response.text());
+  if (text.includes(plain(quote).trim())) return 'ok';
+  // Some sites sometimes show a script a short page, such as "are you human?", instead of the real one.
+  if (!post && (/\.pdf$/i.test(url) || text.length < 1000 || /captcha|just a moment|checking your browser/.test(text))) return 'by hand: the site showed another page';
+  return 'quote not found';
 }
 
 const count = {};
